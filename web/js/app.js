@@ -34,7 +34,7 @@ const thumb = (w, cls = 'thumb') => (w.img
   : `<span class="${cls} none" aria-hidden="true"></span>`);
 
 // sort: ordered levels — the first is the primary sort, the next ones break its ties
-const DEFAULT_SORT = [{ key: 'damage', dir: -1 }];
+const DEFAULT_SORT = [{ key: 'name', dir: 1 }];
 const defaultDir = (k) => (k === 'name' || k === 'ammo' ? 1 : -1);
 const S = { view: 'weapons', q: '', section: 'all', ammo: 'all', slots: 'all', sort: [...DEFAULT_SORT],
   sel: [], zone: 'torso_upper', rng: { ...FULL }, open: new Set(), cols: null };
@@ -383,7 +383,7 @@ function renderWeapons() {
     }
     return a.name.localeCompare(b.name);
   });
-  $('#reset-sort').hidden = S.sort.length === 1 && S.sort[0].key === 'damage' && S.sort[0].dir === -1;
+  $('#reset-sort').hidden = S.sort.length === 1 && S.sort[0].key === DEFAULT_SORT[0].key && S.sort[0].dir === DEFAULT_SORT[0].dir;
   const sig = `${S.section}|${S.ammo}|${S.slots}|${S.q}|${S.sort.map((l) => l.key + l.dir).join(',')}`;
   const animate = sig !== lastFilterSig; lastFilterSig = sig;
   const selMap = new Map(S.sel.map((x) => [x.key, x]));
@@ -868,7 +868,6 @@ function bind() {
     S.cols = loadCols();
     D = await load();
     readHash();
-    if (!location.hash && !S.sel.length) S.sel = [{ key: 'krag', ammo: null, slot: 0 }, { key: 'sparks', ammo: null, slot: 1 }].filter((s) => D.byKey.has(s.key));
     bind(); renderMeta(); update();
   } catch (err) {
     document.querySelector('main').innerHTML = `<div class="panel empty">Could not load the data (${esc(err.message)}). If you opened the file directly, serve the <code>web/</code> folder with <code>py -m http.server</code>.</div>`;
