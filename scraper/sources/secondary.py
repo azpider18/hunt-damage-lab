@@ -9,6 +9,8 @@ from __future__ import annotations
 import html as htmllib
 import re
 
+from ..diff import opaque_id
+
 LISTING_PATH = "/wiki/World_Items"
 MELEE_ANCHOR = "Melee_Weapons"
 
@@ -82,5 +84,5 @@ def normalize_world_melee(path: str, page_html: str) -> dict:
         "throwKills": bool(_THROW_KILLS_RE.search(body_text)),
         "description": first_para,
         "imagePath": htmllib.unescape(img.group(1)) if img else None,  # e.g. /images/<file>.png?<hash>
-        "_source_id": path,
+        "_source_id": opaque_id(path),
     }

@@ -6,6 +6,11 @@ import json
 from typing import Any
 
 
+def opaque_id(source_path: str) -> str:
+    """Stable, non-readable stand-in for a path on the upstream site (never published as the path itself)."""
+    return hashlib.sha256(source_path.encode("utf-8")).hexdigest()[:12]
+
+
 def _content(rec: dict) -> dict:
     return {k: v for k, v in rec.items() if not k.startswith("_")}
 

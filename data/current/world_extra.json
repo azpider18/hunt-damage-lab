@@ -1,7 +1,7 @@
 {
   "pitchfork": {
     "_revid": null,
-    "_source_id": "removed",
+    "_source_id": "5077dfac9167",
     "description": "Pitchforks can be found all over the world. They are a powerful melee weapon and cause weak blunt damage on the light attack and piercing damage on the heavy attack. In addition, they can be thrown.",
     "id": "pitchfork",
     "imageFile": "World Item Pitchfork.png",
@@ -17,7 +17,7 @@
   },
   "shovel": {
     "_revid": null,
-    "_source_id": "removed",
+    "_source_id": "b7ca93038053",
     "description": "Shovels can be found all over the world. They are a powerful melee weapon and cause rending damage on the light attack and blunt damage on the heavy attack. In addition, they can be thrown.",
     "id": "shovel",
     "imageFile": "World Item Shovel.png",
@@ -30,7 +30,7 @@
   },
   "sledgehammer": {
     "_revid": null,
-    "_source_id": "removed",
+    "_source_id": "a3ec855d8e95",
     "description": "Sledgehammers can be found all over the world. They are a powerful melee weapon and cause blunt damage. In addition, they can be thrown.",
     "id": "sledgehammer",
     "imageFile": "World Item Sledgehammer.png",
@@ -43,7 +43,7 @@
   },
   "wood-axe": {
     "_revid": null,
-    "_source_id": "removed",
+    "_source_id": "5e234f714ad6",
     "description": "Wood Axes can be found all over the world. They are a powerful melee weapon and cause rending damage. In addition, they can be thrown.",
     "id": "wood-axe",
     "imageFile": "World Item Wood Axe.png",

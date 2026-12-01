@@ -1,7 +1,7 @@
 {
   "bear-trap": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "46d028500460",
     "attacks": [
       {
         "collision": "swing",
@@ -41,7 +41,7 @@
   },
   "lantern": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "bae850b438e4",
     "attacks": [
       {
         "damage": 5,
@@ -98,7 +98,7 @@
   },
   "maxim-m1895": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "e1f29c12842e",
     "actionType": "auto",
     "ammo": null,
     "ammoLoaded": 50,
@@ -158,7 +158,7 @@
   },
   "powder-keg": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "bf64171f5dbe",
     "attacks": [
       {
         "collision": "swing",
@@ -198,7 +198,7 @@
   },
   "shovel": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "08c73f7325d9",
     "actionType": "blunt",
     "ammo": null,
     "ammoLoaded": null,
@@ -245,7 +245,7 @@
   },
   "sledgehammer": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "60fe9573b5b8",
     "actionType": "blunt",
     "ammo": null,
     "ammoLoaded": null,
@@ -292,7 +292,7 @@
   },
   "water-bottle": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "87dd8fd0453f",
     "attacks": [
       {
         "damage": 72,

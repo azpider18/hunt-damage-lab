@@ -14,6 +14,7 @@ import re
 from typing import Any
 
 from ..devalue import unflatten
+from ..diff import opaque_id
 from ..jsmodule import parse_json_module
 
 SLUG_RE = re.compile(r'href="/weapons/([a-z0-9][a-z0-9-]*)/"')
@@ -151,7 +152,7 @@ def normalize_weapon(w: dict, patch: str | None, source_path: str) -> dict:
         "cardStats": w.get("cardStats") or {},
         "ammoOptions": ammo_options,
         "_patch": patch,
-        "_source_id": source_path,
+        "_source_id": opaque_id(source_path),
     }
 
 
@@ -174,7 +175,7 @@ def normalize_world(kind: str, obj: dict, patch: str | None, source_path: str) -
         "burnIntensity": obj.get("burnIntensity"),
         "traitEffects": obj.get("traitEffects"),
         "_patch": patch,
-        "_source_id": source_path,
+        "_source_id": opaque_id(source_path),
     }
 
 
@@ -193,7 +194,7 @@ def normalize_constants(tables: dict, patch: str | None, source_path: str) -> di
         "_generatedAt": tables.get("generatedAt"),
         "_extractorVersion": tables.get("extractorVersion"),
         "_patch": patch,
-        "_source_id": source_path,
+        "_source_id": opaque_id(source_path),
     }
 
 

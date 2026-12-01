@@ -1,7 +1,7 @@
 {
   "1865-carbine": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "2bc1f2381040",
     "actionType": "lever",
     "ammo": "medium",
     "ammoLoaded": 7,
@@ -156,7 +156,7 @@
   },
   "1865-carbine-aperture": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "8601e3599731",
     "actionType": "lever",
     "ammo": "medium",
     "ammoLoaded": 7,
@@ -311,7 +311,7 @@
   },
   "1865-carbine-silencer": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "ddb5e6525bf4",
     "actionType": "lever",
     "ammo": "medium",
     "ammoLoaded": 7,
@@ -466,7 +466,7 @@
   },
   "1890-cavalry": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "a47f0853dd52",
     "actionType": "single",
     "ammo": "long",
     "ammoLoaded": 1,
@@ -623,7 +623,7 @@
   },
   "auto-4-shorty": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "56c17764a73c",
     "actionType": "semi",
     "ammo": "shotgun",
     "ammoLoaded": 3,
@@ -821,7 +821,7 @@
   },
   "auto-5": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "fbb8aed59646",
     "actionType": "semi",
     "ammo": "shotgun",
     "ammoLoaded": 4,
@@ -1035,7 +1035,7 @@
   },
   "baseball-bat": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "70fd3b4f1347",
     "actionType": "blunt",
     "ammo": null,
     "ammoLoaded": null,
@@ -1086,7 +1086,7 @@
   },
   "berthier-1892": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "c4a156f87a5b",
     "actionType": "bolt",
     "ammo": "special-long",
     "ammoLoaded": 3,
@@ -1239,7 +1239,7 @@
   },
   "berthier-1892-deadeye": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "6a520002adcc",
     "actionType": "bolt",
     "ammo": "special-long",
     "ammoLoaded": 3,
@@ -1392,7 +1392,7 @@
   },
   "berthier-1892-marksman": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "e6743a45c0ff",
     "actionType": "bolt",
     "ammo": "special-long",
     "ammoLoaded": 3,
@@ -1545,7 +1545,7 @@
   },
   "berthier-1892-riposte": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "fc7a60a43d49",
     "actionType": "bolt",
     "ammo": "special-long",
     "ammoLoaded": 3,
@@ -1698,7 +1698,7 @@
   },
   "bomb-lance": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "36a512559b18",
     "actionType": "special",
     "ammo": "special",
     "ammoLoaded": 1,
@@ -1894,7 +1894,7 @@
   },
   "bomb-launcher": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "e74f16bb9742",
     "actionType": "special",
     "ammo": "special",
     "ammoLoaded": 1,
@@ -2089,7 +2089,7 @@
   },
   "bornheim-no-3": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "d6690b12c828",
     "actionType": "semi",
     "ammo": "compact",
     "ammoLoaded": 5,
@@ -2270,7 +2270,7 @@
   },
   "bornheim-no-3-extended": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "262280696a84",
     "actionType": "semi",
     "ammo": "compact",
     "ammoLoaded": 8,
@@ -2451,7 +2451,7 @@
   },
   "bornheim-no-3-match": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "ea7ca8028b43",
     "actionType": "semi",
     "ammo": "compact",
     "ammoLoaded": 5,
@@ -2632,7 +2632,7 @@
   },
   "bornheim-no-3-silencer": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "0c6e92cfef51",
     "actionType": "semi",
     "ammo": "compact",
     "ammoLoaded": 5,
@@ -2800,7 +2800,7 @@
   },
   "burgess": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "42d0d34dfdec",
     "actionType": "pump",
     "ammo": "shotgun",
     "ammoLoaded": 6,
@@ -3054,7 +3054,7 @@
   },
   "burgess-bayonet": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "ac11f74b76bb",
     "actionType": "pump",
     "ammo": "shotgun",
     "ammoLoaded": 6,
@@ -3308,7 +3308,7 @@
   },
   "burgess-trauma": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "1a147aaafbfe",
     "actionType": "pump",
     "ammo": "shotgun",
     "ammoLoaded": 6,
@@ -3562,7 +3562,7 @@
   },
   "cavalry-saber": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "862f48962d17",
     "actionType": "stab",
     "ammo": null,
     "ammoLoaded": null,
@@ -3613,7 +3613,7 @@
   },
   "centennial": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "464ca8b7c63e",
     "actionType": "lever",
     "ammo": "medium",
     "ammoLoaded": 9,
@@ -3851,7 +3851,7 @@
   },
   "centennial-pointman": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "8dcde15c0f76",
     "actionType": "lever",
     "ammo": "medium",
     "ammoLoaded": 5,
@@ -4089,7 +4089,7 @@
   },
   "centennial-shorty": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "5d960aed76e2",
     "actionType": "lever",
     "ammo": "medium",
     "ammoLoaded": 5,
@@ -4327,7 +4327,7 @@
   },
   "centennial-shorty-silencer": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "fc0699d1086e",
     "actionType": "lever",
     "ammo": "medium",
     "ammoLoaded": 5,
@@ -4565,7 +4565,7 @@
   },
   "centennial-sniper": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "39f50cd83e15",
     "actionType": "lever",
     "ammo": "medium",
     "ammoLoaded": 9,
@@ -4803,7 +4803,7 @@
   },
   "centennial-trauma": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "6ae8bab875d3",
     "actionType": "lever",
     "ammo": "medium",
     "ammoLoaded": 9,
@@ -5041,7 +5041,7 @@
   },
   "chu-ko-nu": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "4c2d5d302bbd",
     "actionType": "single",
     "ammo": "special",
     "ammoLoaded": 10,
@@ -5219,7 +5219,7 @@
   },
   "combat-axe": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "90972fd38664",
     "actionType": "slash",
     "ammo": null,
     "ammoLoaded": null,
@@ -5270,7 +5270,7 @@
   },
   "conversion": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "9b9d0c8739fe",
     "actionType": "single",
     "ammo": "compact",
     "ammoLoaded": 6,
@@ -5425,7 +5425,7 @@
   },
   "conversion-chain-pistol": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "687ed22f0e01",
     "actionType": "single",
     "ammo": "compact",
     "ammoLoaded": 17,
@@ -5580,7 +5580,7 @@
   },
   "crossbow": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "50957f914911",
     "actionType": "single",
     "ammo": "special",
     "ammoLoaded": 1,
@@ -5797,7 +5797,7 @@
   },
   "crossbow-deadeye": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "0dc9b42a6dab",
     "actionType": "single",
     "ammo": "special",
     "ammoLoaded": 1,
@@ -6014,7 +6014,7 @@
   },
   "derringer-pennyshot": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "7e36d32d2b75",
     "actionType": "single",
     "ammo": "shotgun",
     "ammoLoaded": 2,
@@ -6093,7 +6093,7 @@
   },
   "dolch-96": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "698ef03ce8d2",
     "actionType": "semi",
     "ammo": "special",
     "ammoLoaded": 10,
@@ -6219,7 +6219,7 @@
   },
   "dolch-96-bullseye": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "35711ff9cf5a",
     "actionType": "semi",
     "ammo": "special",
     "ammoLoaded": 10,
@@ -6345,7 +6345,7 @@
   },
   "dolch-96-claw": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "531080f72ee0",
     "actionType": "semi",
     "ammo": "special",
     "ammoLoaded": 10,
@@ -6471,7 +6471,7 @@
   },
   "dolch-96-precision": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "bea5f31e33c0",
     "actionType": "semi",
     "ammo": "special",
     "ammoLoaded": 10,
@@ -6597,7 +6597,7 @@
   },
   "drilling": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "3304469f698d",
     "actionType": "break",
     "ammo": "medium",
     "ammoLoaded": 2,
@@ -6810,7 +6810,7 @@
   },
   "drilling-hatchet": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "6516feaaaf3a",
     "actionType": "break",
     "ammo": "medium",
     "ammoLoaded": 2,
@@ -7023,7 +7023,7 @@
   },
   "drilling-shorty": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "d25c3b12ab11",
     "actionType": "break",
     "ammo": "medium",
     "ammoLoaded": 2,
@@ -7236,7 +7236,7 @@
   },
   "dusters": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "b63a6e7114f0",
     "actionType": "blunt",
     "ammo": null,
     "ammoLoaded": null,
@@ -7287,7 +7287,7 @@
   },
   "flame-rifle": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "cc61f835f188",
     "actionType": "special",
     "ammo": null,
     "ammoLoaded": 140,
@@ -7346,7 +7346,7 @@
   },
   "flare-pistol": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "e17c9c9647bd",
     "actionType": "single",
     "ammo": "special",
     "ammoLoaded": 1,
@@ -7404,7 +7404,7 @@
   },
   "frontier-73c": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "378869ca66c9",
     "actionType": "lever",
     "ammo": "compact",
     "ammoLoaded": 7,
@@ -7639,7 +7639,7 @@
   },
   "frontier-73c-marksman": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "c839f5a8c4c6",
     "actionType": "lever",
     "ammo": "compact",
     "ammoLoaded": 7,
@@ -7874,7 +7874,7 @@
   },
   "frontier-73c-silencer": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "275a0e85680b",
     "actionType": "lever",
     "ammo": "compact",
     "ammoLoaded": 7,
@@ -8109,7 +8109,7 @@
   },
   "hand-crossbow": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "3e9fac76b3fa",
     "actionType": "single",
     "ammo": "special",
     "ammoLoaded": 1,
@@ -8328,7 +8328,7 @@
   },
   "haymaker": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "9dd689e9ae17",
     "actionType": "single",
     "ammo": "long",
     "ammoLoaded": 9,
@@ -8480,7 +8480,7 @@
   },
   "heavy-knife": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "d12b4728bdd7",
     "actionType": "slash",
     "ammo": null,
     "ammoLoaded": null,
@@ -8531,7 +8531,7 @@
   },
   "homestead-78": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "8f0f9eaa4ffb",
     "actionType": "single",
     "ammo": "shotgun",
     "ammoLoaded": 2,
@@ -8786,7 +8786,7 @@
   },
   "hunting-bow": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "e78cb6966b66",
     "actionType": "single",
     "ammo": "special",
     "ammoLoaded": 1,
@@ -8968,7 +8968,7 @@
   },
   "infantry-73l": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "3cd43c827f80",
     "actionType": "lever",
     "ammo": "compact",
     "ammoLoaded": 17,
@@ -9203,7 +9203,7 @@
   },
   "infantry-73l-bayonet": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "2a47194a1745",
     "actionType": "lever",
     "ammo": "compact",
     "ammoLoaded": 17,
@@ -9438,7 +9438,7 @@
   },
   "infantry-73l-sniper": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "306cc4eeed61",
     "actionType": "lever",
     "ammo": "compact",
     "ammoLoaded": 17,
@@ -9673,7 +9673,7 @@
   },
   "katana": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "dac1a3075f9b",
     "actionType": "stab",
     "ammo": null,
     "ammoLoaded": null,
@@ -9724,7 +9724,7 @@
   },
   "knife": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "fd656a8aa6f5",
     "actionType": "stab",
     "ammo": null,
     "ammoLoaded": null,
@@ -9775,7 +9775,7 @@
   },
   "knuckle-knife": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "3d3a0d676fec",
     "actionType": "stab",
     "ammo": null,
     "ammoLoaded": null,
@@ -9826,7 +9826,7 @@
   },
   "krag": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "84947c1e92e7",
     "actionType": "bolt",
     "ammo": "special-long",
     "ammoLoaded": 5,
@@ -10006,7 +10006,7 @@
   },
   "krag-bayonet": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "55bdcf5adf42",
     "actionType": "bolt",
     "ammo": "special-long",
     "ammoLoaded": 5,
@@ -10186,7 +10186,7 @@
   },
   "krag-silencer": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "7629cd68182f",
     "actionType": "bolt",
     "ammo": "special-long",
     "ammoLoaded": 5,
@@ -10366,7 +10366,7 @@
   },
   "krag-sniper": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "a24231c39ce3",
     "actionType": "bolt",
     "ammo": "special-long",
     "ammoLoaded": 5,
@@ -10546,7 +10546,7 @@
   },
   "lebel-1886": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "995f55514f5e",
     "actionType": "bolt",
     "ammo": "special-long",
     "ammoLoaded": 10,
@@ -10699,7 +10699,7 @@
   },
   "lebel-1886-aperture": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "107222d6ecbc",
     "actionType": "bolt",
     "ammo": "special-long",
     "ammoLoaded": 10,
@@ -10852,7 +10852,7 @@
   },
   "lebel-1886-marksman": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "f78580c36757",
     "actionType": "bolt",
     "ammo": "special-long",
     "ammoLoaded": 10,
@@ -11005,7 +11005,7 @@
   },
   "lebel-1886-talon": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "b4324c3b6033",
     "actionType": "bolt",
     "ammo": "special-long",
     "ammoLoaded": 10,
@@ -11158,7 +11158,7 @@
   },
   "lemat": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "d05cdcf28929",
     "actionType": "single",
     "ammo": "compact",
     "ammoLoaded": 9,
@@ -11340,7 +11340,7 @@
   },
   "lemat-carbine": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "233699b3400d",
     "actionType": "single",
     "ammo": "compact",
     "ammoLoaded": 9,
@@ -11522,7 +11522,7 @@
   },
   "lemat-carbine-marksman": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "981cffe5c892",
     "actionType": "single",
     "ammo": "compact",
     "ammoLoaded": 9,
@@ -11691,7 +11691,7 @@
   },
   "long-derringer": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "93773b1b59d9",
     "actionType": "single",
     "ammo": "long",
     "ammoLoaded": 1,
@@ -11762,7 +11762,7 @@
   },
   "machete": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "1b96b16a99b9",
     "actionType": "slash",
     "ammo": null,
     "ammoLoaded": null,
@@ -11813,7 +11813,7 @@
   },
   "mako-1895": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "5204e402445c",
     "actionType": "lever",
     "ammo": "long",
     "ammoLoaded": 6,
@@ -11969,7 +11969,7 @@
   },
   "mako-1895-aperture": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "a17ce8d83389",
     "actionType": "lever",
     "ammo": "long",
     "ammoLoaded": 6,
@@ -12125,7 +12125,7 @@
   },
   "mako-1895-claw": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "4cb6dbbd39b3",
     "actionType": "lever",
     "ammo": "long",
     "ammoLoaded": 6,
@@ -12281,7 +12281,7 @@
   },
   "marathon": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "58c416b26fa1",
     "actionType": "pump",
     "ammo": "compact",
     "ammoLoaded": 15,
@@ -12488,7 +12488,7 @@
   },
   "marathon-swift": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "db5daea7ed0b",
     "actionType": "pump",
     "ammo": "compact",
     "ammoLoaded": 15,
@@ -12695,7 +12695,7 @@
   },
   "martini-henry": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "57897bc4ad69",
     "actionType": "single",
     "ammo": "long",
     "ammoLoaded": 1,
@@ -12906,7 +12906,7 @@
   },
   "martini-henry-deadeye": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "3c34a82924e8",
     "actionType": "single",
     "ammo": "long",
     "ammoLoaded": 1,
@@ -13117,7 +13117,7 @@
   },
   "martini-henry-ironside": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "a4fb3fb4c1ef",
     "actionType": "single",
     "ammo": "long",
     "ammoLoaded": 5,
@@ -13328,7 +13328,7 @@
   },
   "martini-henry-marksman": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "eec63ec7bd86",
     "actionType": "single",
     "ammo": "long",
     "ammoLoaded": 1,
@@ -13539,7 +13539,7 @@
   },
   "martini-henry-riposte": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "5ab7fe116a94",
     "actionType": "single",
     "ammo": "long",
     "ammoLoaded": 1,
@@ -13750,7 +13750,7 @@
   },
   "maynard-sniper": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "5542dc6b59cc",
     "actionType": "single",
     "ammo": "medium",
     "ammoLoaded": 1,
@@ -13934,7 +13934,7 @@
   },
   "maynard-sniper-silencer": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "a7ca204781b8",
     "actionType": "single",
     "ammo": "medium",
     "ammoLoaded": 1,
@@ -14118,7 +14118,7 @@
   },
   "mosin-nagant": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "d9252cecab75",
     "actionType": "bolt",
     "ammo": "special-long",
     "ammoLoaded": 5,
@@ -14271,7 +14271,7 @@
   },
   "mosin-nagant-avtomat": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "a613c8cae433",
     "actionType": "auto",
     "ammo": "special-long",
     "ammoLoaded": 15,
@@ -14424,7 +14424,7 @@
   },
   "mosin-nagant-bayonet": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "a0432e6266bb",
     "actionType": "bolt",
     "ammo": "special-long",
     "ammoLoaded": 5,
@@ -14577,7 +14577,7 @@
   },
   "mosin-nagant-sniper": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "2de52961d712",
     "actionType": "bolt",
     "ammo": "special-long",
     "ammoLoaded": 5,
@@ -14730,7 +14730,7 @@
   },
   "mosin-obrez": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "9c08fb79ca01",
     "actionType": "bolt",
     "ammo": "special-long",
     "ammoLoaded": 5,
@@ -14883,7 +14883,7 @@
   },
   "mosin-obrez-extended": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "e7a365dc4f7a",
     "actionType": "bolt",
     "ammo": "special-long",
     "ammoLoaded": 15,
@@ -15036,7 +15036,7 @@
   },
   "mosin-obrez-mace": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "242ec806b4cc",
     "actionType": "bolt",
     "ammo": "special-long",
     "ammoLoaded": 5,
@@ -15189,7 +15189,7 @@
   },
   "mosin-obrez-match": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "64b869b5bf6a",
     "actionType": "bolt",
     "ammo": "special-long",
     "ammoLoaded": 5,
@@ -15342,7 +15342,7 @@
   },
   "mosin-obrez-sharpeye": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "f13e0574da5a",
     "actionType": "bolt",
     "ammo": "special-long",
     "ammoLoaded": 5,
@@ -15495,7 +15495,7 @@
   },
   "nagant-m1895": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "3d3e6f024f43",
     "actionType": "single",
     "ammo": "compact",
     "ammoLoaded": 7,
@@ -15704,7 +15704,7 @@
   },
   "nagant-m1895-deadeye": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "adfebc39cfcd",
     "actionType": "single",
     "ammo": "compact",
     "ammoLoaded": 7,
@@ -15913,7 +15913,7 @@
   },
   "nagant-m1895-precision": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "d45ccb9fad00",
     "actionType": "single",
     "ammo": "compact",
     "ammoLoaded": 7,
@@ -16122,7 +16122,7 @@
   },
   "nagant-m1895-silencer": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "97850c8d2f81",
     "actionType": "single",
     "ammo": "compact",
     "ammoLoaded": 7,
@@ -16318,7 +16318,7 @@
   },
   "new-army": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "ce9c9e8666f9",
     "actionType": "double",
     "ammo": "compact",
     "ammoLoaded": 6,
@@ -16473,7 +16473,7 @@
   },
   "new-army-swift": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "4a9d61ce74de",
     "actionType": "double",
     "ammo": "compact",
     "ammoLoaded": 6,
@@ -16628,7 +16628,7 @@
   },
   "nitro-express": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "448bd659d80f",
     "actionType": "break",
     "ammo": "special",
     "ammoLoaded": 2,
@@ -16815,7 +16815,7 @@
   },
   "officer": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "4b8b8c8ba4ae",
     "actionType": "double",
     "ammo": "compact",
     "ammoLoaded": 7,
@@ -17024,7 +17024,7 @@
   },
   "officer-brawler": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "9ebf6d7bc8ea",
     "actionType": "double",
     "ammo": "compact",
     "ammoLoaded": 7,
@@ -17233,7 +17233,7 @@
   },
   "officer-carbine": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "9fdf670ef61d",
     "actionType": "single",
     "ammo": "compact",
     "ammoLoaded": 7,
@@ -17442,7 +17442,7 @@
   },
   "officer-carbine-deadeye": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "e3cdde50c8fd",
     "actionType": "single",
     "ammo": "compact",
     "ammoLoaded": 7,
@@ -17651,7 +17651,7 @@
   },
   "pax": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "d8b3b2af1cfc",
     "actionType": "single",
     "ammo": "medium",
     "ammoLoaded": 6,
@@ -17886,7 +17886,7 @@
   },
   "pax-claw": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "d986df02b58a",
     "actionType": "single",
     "ammo": "medium",
     "ammoLoaded": 6,
@@ -18121,7 +18121,7 @@
   },
   "pax-trueshot": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "2e885c9682cb",
     "actionType": "single",
     "ammo": "medium",
     "ammoLoaded": 6,
@@ -18356,7 +18356,7 @@
   },
   "quad-derringer": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "74530729da65",
     "actionType": "single",
     "ammo": "derringer",
     "ammoLoaded": 4,
@@ -18431,7 +18431,7 @@
   },
   "railroad-hammer": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "22f2a967ba83",
     "actionType": "blunt",
     "ammo": null,
     "ammoLoaded": null,
@@ -18482,7 +18482,7 @@
   },
   "ranger-73": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "c7bee4fb782b",
     "actionType": "lever",
     "ammo": "compact",
     "ammoLoaded": 15,
@@ -18717,7 +18717,7 @@
   },
   "ranger-73-aperture": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "40b769bf2b3c",
     "actionType": "lever",
     "ammo": "compact",
     "ammoLoaded": 15,
@@ -18952,7 +18952,7 @@
   },
   "ranger-73-swift": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "18b70eb6a28b",
     "actionType": "lever",
     "ammo": "compact",
     "ammoLoaded": 15,
@@ -19187,7 +19187,7 @@
   },
   "ranger-73-talon": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "1ebab6e8f173",
     "actionType": "lever",
     "ammo": "compact",
     "ammoLoaded": 15,
@@ -19422,7 +19422,7 @@
   },
   "rival-78": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "97c059d1d5e0",
     "actionType": "single",
     "ammo": "shotgun",
     "ammoLoaded": 2,
@@ -19677,7 +19677,7 @@
   },
   "rival-78-mace": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "0a118050ba8a",
     "actionType": "single",
     "ammo": "shotgun",
     "ammoLoaded": 2,
@@ -19908,7 +19908,7 @@
   },
   "rival-78-shorty": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "8f65db5e1c52",
     "actionType": "single",
     "ammo": "shotgun",
     "ammoLoaded": 2,
@@ -20139,7 +20139,7 @@
   },
   "rival-78-trauma": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "178b3855e256",
     "actionType": "single",
     "ammo": "shotgun",
     "ammoLoaded": 2,
@@ -20394,7 +20394,7 @@
   },
   "romero-77": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "04979e12f07c",
     "actionType": "single",
     "ammo": "shotgun",
     "ammoLoaded": 1,
@@ -20634,7 +20634,7 @@
   },
   "romero-77-alamo": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "cd3606941b72",
     "actionType": "single",
     "ammo": "shotgun",
     "ammoLoaded": 4,
@@ -20874,7 +20874,7 @@
   },
   "romero-77-hatchet": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "669a757384b0",
     "actionType": "single",
     "ammo": "shotgun",
     "ammoLoaded": 1,
@@ -21090,7 +21090,7 @@
   },
   "romero-77-shorty": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "3aaa01a9d8a4",
     "actionType": "single",
     "ammo": "shotgun",
     "ammoLoaded": 1,
@@ -21306,7 +21306,7 @@
   },
   "romero-77-talon": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "4c854963050e",
     "actionType": "single",
     "ammo": "shotgun",
     "ammoLoaded": 1,
@@ -21546,7 +21546,7 @@
   },
   "scottfield": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "2ba6cd89da1e",
     "actionType": "single",
     "ammo": "medium",
     "ammoLoaded": 6,
@@ -21756,7 +21756,7 @@
   },
   "scottfield-brawler": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "b407d1b8d5e2",
     "actionType": "single",
     "ammo": "medium",
     "ammoLoaded": 6,
@@ -21966,7 +21966,7 @@
   },
   "scottfield-precision": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "922a9403c49f",
     "actionType": "single",
     "ammo": "medium",
     "ammoLoaded": 6,
@@ -22176,7 +22176,7 @@
   },
   "scottfield-spitfire": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "a322b605f03b",
     "actionType": "single",
     "ammo": "medium",
     "ammoLoaded": 6,
@@ -22386,7 +22386,7 @@
   },
   "scottfield-swift": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "7366a0d9408e",
     "actionType": "single",
     "ammo": "medium",
     "ammoLoaded": 6,
@@ -22596,7 +22596,7 @@
   },
   "shredder": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "8affe47fc84f",
     "actionType": "special",
     "ammo": "special",
     "ammoLoaded": 6,
@@ -22672,7 +22672,7 @@
   },
   "slate": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "3cb3c01c3116",
     "actionType": "pump",
     "ammo": "shotgun",
     "ammoLoaded": 5,
@@ -22854,7 +22854,7 @@
   },
   "slate-riposte": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "64d2cdcfd8f8",
     "actionType": "pump",
     "ammo": "shotgun",
     "ammoLoaded": 5,
@@ -23036,7 +23036,7 @@
   },
   "sparks": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "aa7c3050782c",
     "actionType": "single",
     "ammo": "long",
     "ammoLoaded": 1,
@@ -23241,7 +23241,7 @@
   },
   "sparks-pistol": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "fb5e167049de",
     "actionType": "single",
     "ammo": "long",
     "ammoLoaded": 1,
@@ -23446,7 +23446,7 @@
   },
   "sparks-pistol-silencer": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "5ea164d573ab",
     "actionType": "single",
     "ammo": "long",
     "ammoLoaded": 1,
@@ -23651,7 +23651,7 @@
   },
   "sparks-silencer": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "793f4419010c",
     "actionType": "single",
     "ammo": "long",
     "ammoLoaded": 1,
@@ -23856,7 +23856,7 @@
   },
   "sparks-sniper": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "c49cdbae63b7",
     "actionType": "single",
     "ammo": "long",
     "ammoLoaded": 1,
@@ -24061,7 +24061,7 @@
   },
   "specter-1882": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "9dce4416e0c5",
     "actionType": "pump",
     "ammo": "shotgun",
     "ammoLoaded": 4,
@@ -24315,7 +24315,7 @@
   },
   "specter-1882-bayonet": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "062c69af455a",
     "actionType": "pump",
     "ammo": "shotgun",
     "ammoLoaded": 4,
@@ -24570,7 +24570,7 @@
   },
   "specter-1882-shorty": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "2077063f4a0d",
     "actionType": "pump",
     "ammo": "shotgun",
     "ammoLoaded": 3,
@@ -24801,7 +24801,7 @@
   },
   "springfield-1866": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "766e8153392c",
     "actionType": "single",
     "ammo": "medium",
     "ammoLoaded": 1,
@@ -25011,7 +25011,7 @@
   },
   "springfield-1866-bayonet": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "da518a37d8ce",
     "actionType": "single",
     "ammo": "medium",
     "ammoLoaded": 1,
@@ -25221,7 +25221,7 @@
   },
   "springfield-1866-bullseye": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "309eb3585e8f",
     "actionType": "single",
     "ammo": "medium",
     "ammoLoaded": 1,
@@ -25431,7 +25431,7 @@
   },
   "springfield-1866-marksman": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "39f0a5cac010",
     "actionType": "single",
     "ammo": "medium",
     "ammoLoaded": 1,
@@ -25641,7 +25641,7 @@
   },
   "springfield-1866-shorty": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "9f1d1f958c91",
     "actionType": "single",
     "ammo": "medium",
     "ammoLoaded": 1,
@@ -25851,7 +25851,7 @@
   },
   "springfield-1866-striker": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "3072a7389edc",
     "actionType": "single",
     "ammo": "medium",
     "ammoLoaded": 1,
@@ -26061,7 +26061,7 @@
   },
   "terminus": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "e812b838137d",
     "actionType": "lever",
     "ammo": "shotgun",
     "ammoLoaded": 6,
@@ -26315,7 +26315,7 @@
   },
   "terminus-shorty": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "04ffd7113fbc",
     "actionType": "lever",
     "ammo": "shotgun",
     "ammoLoaded": 5,
@@ -26546,7 +26546,7 @@
   },
   "throwing-axes": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "c1ff34da38f3",
     "actionType": "throw",
     "ammo": null,
     "ammoLoaded": 3,
@@ -26603,7 +26603,7 @@
   },
   "throwing-knives": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "bbdeaece61cb",
     "actionType": "throw",
     "ammo": null,
     "ammoLoaded": 8,
@@ -26660,7 +26660,7 @@
   },
   "throwing-spear": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "3059c0ce362b",
     "actionType": "throw",
     "ammo": null,
     "ammoLoaded": 1,
@@ -26717,7 +26717,7 @@
   },
   "uppercut": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "664e73868c84",
     "actionType": "single",
     "ammo": "long",
     "ammoLoaded": 6,
@@ -26898,7 +26898,7 @@
   },
   "uppercut-deadeye": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "afd60ddcf16e",
     "actionType": "single",
     "ammo": "long",
     "ammoLoaded": 6,
@@ -27079,7 +27079,7 @@
   },
   "uppercut-precision": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "e9326c5708fc",
     "actionType": "single",
     "ammo": "long",
     "ammoLoaded": 6,
@@ -27260,7 +27260,7 @@
   },
   "vandal-73c": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "5e66c3ae8e43",
     "actionType": "lever",
     "ammo": "compact",
     "ammoLoaded": 6,
@@ -27495,7 +27495,7 @@
   },
   "vandal-73c-bullseye": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "f93fb49ee7ec",
     "actionType": "lever",
     "ammo": "compact",
     "ammoLoaded": 6,
@@ -27730,7 +27730,7 @@
   },
   "vandal-73c-striker": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "4e914ecc3715",
     "actionType": "lever",
     "ammo": "compact",
     "ammoLoaded": 6,
@@ -27965,7 +27965,7 @@
   },
   "vetterli-71": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "ec05ac719cd4",
     "actionType": "bolt",
     "ammo": "medium",
     "ammoLoaded": 6,
@@ -28175,7 +28175,7 @@
   },
   "vetterli-71-bayonet": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "7d5d3ea213a9",
     "actionType": "bolt",
     "ammo": "medium",
     "ammoLoaded": 6,
@@ -28385,7 +28385,7 @@
   },
   "vetterli-71-cyclone": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "a1756888151b",
     "actionType": "semi",
     "ammo": "medium",
     "ammoLoaded": 3,
@@ -28595,7 +28595,7 @@
   },
   "vetterli-71-deadeye": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "a210511e942e",
     "actionType": "bolt",
     "ammo": "medium",
     "ammoLoaded": 6,
@@ -28805,7 +28805,7 @@
   },
   "vetterli-71-marksman": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "6a437e3c957d",
     "actionType": "bolt",
     "ammo": "medium",
     "ammoLoaded": 6,
@@ -29015,7 +29015,7 @@
   },
   "vetterli-71-silencer": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "fc53ea2e7a91",
     "actionType": "bolt",
     "ammo": "medium",
     "ammoLoaded": 6,
@@ -29225,7 +29225,7 @@
   },
   "wildland": {
     "_patch": "2.9.1.35",
-    "_source_id": "removed",
+    "_source_id": "eb4b4f5ac0d9",
     "actionType": "lever",
     "ammo": "medium",
     "ammoLoaded": 15,

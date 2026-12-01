@@ -24,7 +24,7 @@ from typing import Callable
 
 from . import config
 from .assets import sync_icons, sync_secondary_icons
-from .diff import diff_records, record_hash
+from .diff import diff_records, opaque_id, record_hash
 from .export_web import export as export_web
 from .httpclient import HttpClient
 from .sources import primary as src
@@ -140,11 +140,10 @@ def sync_collection(ctx: Ctx, coll: str, listing_path: str, parse_slugs: Callabl
 def sync_constants(ctx: Ctx) -> tuple[JsonStore, dict, int]:
     current = JsonStore(config.DATA_DIR / "current" / "constants.json")
     changes = _empty()
-    prev_path = (current.data.get("hunter") or {}).get("_source_id")
+    prev_id = (current.data.get("hunter") or {}).get("_source_id")
     if ctx.reparse:
-        path = prev_path
-        if not path:
-            return current, changes, 0
+        # the upstream path is not stored (only its opaque id), so a reparse cannot rebuild the constants
+        return current, changes, 0
     else:
         boot = ctx.client.get(f"{ctx.base}/_app/boot.js")
         if boot.not_modified and current.data and not ctx.full:
@@ -154,7 +153,7 @@ def sync_constants(ctx: Ctx) -> tuple[JsonStore, dict, int]:
         if not rel:
             raise RuntimeError("[constants] data-weapon-tables not found in boot.js: the site may have changed")
         path = f"/_app/{rel}"
-        if path == prev_path and not ctx.full:
+        if opaque_id(path) == prev_id and not ctx.full:
             ctx.log("[constants] same module (same hash), no changes")
             return current, changes, 0
     body, _ = ctx.body(ctx.base + path, conditional=False)  # immutable: the file name changes when the content does
@@ -300,6 +299,9 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--rotation", type=int, help=f"detail pages revalidated without a trigger (default {config.ROTATION_SIZE})")
     p.add_argument("--dry-run", action="store_true", help="write nothing to disk")
     a = p.parse_args(argv)
+    if not config.SOURCE_URL:
+        print("HSW_SOURCE_URL is not set (upstream URL comes from the environment, never from the code)", file=sys.stderr)
+        return 2
     run_etl(full=a.full, limit=a.limit, rotation=a.rotation, dry_run=a.dry_run, reparse=a.reparse)
     return 0
 

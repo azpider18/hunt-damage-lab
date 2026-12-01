@@ -15,9 +15,9 @@ USER_AGENT = os.environ.get(
     "HSW_USER_AGENT",
     "HuntShowdownWeb-ETL/0.1 (fan project; contact: fill in)",
 )
-SOURCE_URL = os.environ.get("HSW_SOURCE_URL", "[upstream]").rstrip("/")
+SOURCE_URL = os.environ.get("HSW_SOURCE_URL", "").rstrip("/")  # upstream URLs come from the environment (secrets)
 # secondary source; empty string disables it
-SECONDARY_URL = os.environ.get("HSW_SECONDARY_URL", "[upstream]").rstrip("/")
+SECONDARY_URL = os.environ.get("HSW_SECONDARY_URL", "").rstrip("/")
 
 MIN_INTERVAL_S = float(os.environ.get("HSW_MIN_INTERVAL", "1.0"))  # between requests to the same host
 TIMEOUT_S = float(os.environ.get("HSW_TIMEOUT", "30"))
