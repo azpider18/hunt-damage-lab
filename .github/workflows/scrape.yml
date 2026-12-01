@@ -1,0 +1,56 @@
+# Daily data update: runs the incremental scraper and publishes the data to the gist the site reads.
+# The site itself is only redeployed when new weapon pictures arrive (they live in the repo, under web/img/).
+#
+# Setup (once): repository secret GIST_TOKEN (token with the "gist" scope) and repository variable GIST_ID.
+# Without them it falls back to committing the data to the repo (every change redeploys the site).
+name: Daily data update
+on:
+  schedule:
+    - cron: "17 9 * * *"   # 09:17 UTC = 06:17 Argentina time
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: scrape
+  cancel-in-progress: false
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    env:
+      GIST_ID: ${{ vars.GIST_ID }}
+      GIST_TOKEN: ${{ secrets.GIST_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Restore HTTP cache (conditional GETs)
+        uses: actions/cache@v4
+        with:
+          path: |
+            state
+            cache
+          key: scraper-state-${{ github.run_id }}
+          restore-keys: scraper-state-
+      - name: Dependencies (Pillow trims oversized pictures)
+        run: pip install -r requirements.txt
+      - name: Offline tests
+        run: python -m unittest -v
+      - name: Pull the baseline from the gist
+        run: python -m scraper.gist pull
+      - name: Scraper (only new or changed items)
+        env:
+          HSW_USER_AGENT: "HuntShowdownWeb-ETL/0.1 (+https://github.com/${{ github.repository }})"
+        run: python -m scraper.run
+      - name: Publish the data to the gist
+        run: python -m scraper.gist push
+      - name: Commit new pictures (redeploys the site)
+        run: |
+          git add web/img
+          # without a gist the repo itself keeps the data (every change redeploys the site)
+          if [ -z "$GIST_ID" ]; then git add data web/data; fi
+          if git diff --cached --quiet; then echo "Nothing to commit"; exit 0; fi
+          git add web/data   # keep the bundled fallback data in step with the pictures
+          git config user.name "hunt-scraper[bot]"
+          git config user.email "actions@users.noreply.github.com"
+          git commit -m "data: update $(date -u +%Y-%m-%d)"
+          git push

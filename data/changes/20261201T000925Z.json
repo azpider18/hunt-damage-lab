@@ -1,0 +1,1869 @@
+{
+  "added": 0,
+  "by_collection": {
+    "constants": {
+      "added": 0,
+      "changed": 0,
+      "checked": 1,
+      "removed": 0
+    },
+    "weapons": {
+      "added": 0,
+      "changed": 161,
+      "checked": 161,
+      "removed": 0
+    },
+    "world": {
+      "added": 0,
+      "changed": 4,
+      "checked": 7,
+      "removed": 0
+    }
+  },
+  "changed": 165,
+  "changes": {
+    "constants": {
+      "added": [],
+      "changed": [],
+      "removed": []
+    },
+    "weapons": {
+      "added": [],
+      "changed": [
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/570263b77425ebda.png",
+              "old": null
+            }
+          ],
+          "name": "1865 Carbine",
+          "slug": "1865-carbine"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/9f7370b13d5ed63a.png",
+              "old": null
+            }
+          ],
+          "name": "1865 Carbine Aperture",
+          "slug": "1865-carbine-aperture"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/13d7183f394cc311.png",
+              "old": null
+            }
+          ],
+          "name": "1865 Carbine Silencer",
+          "slug": "1865-carbine-silencer"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/ab5bdf669ee9029a.png",
+              "old": null
+            }
+          ],
+          "name": "1890 Cavalry",
+          "slug": "1890-cavalry"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/cb33cc31663229a0.png",
+              "old": null
+            }
+          ],
+          "name": "Auto-4 Shorty",
+          "slug": "auto-4-shorty"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/e5a971c3cb1f7477.png",
+              "old": null
+            }
+          ],
+          "name": "Auto-5",
+          "slug": "auto-5"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/61c5371a699e521c.png",
+              "old": null
+            }
+          ],
+          "name": "Baseball Bat",
+          "slug": "baseball-bat"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/d396b66c6b40e241.png",
+              "old": null
+            }
+          ],
+          "name": "Berthier 1892",
+          "slug": "berthier-1892"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/072d9c8ac34e7558.png",
+              "old": null
+            }
+          ],
+          "name": "Berthier 1892 Deadeye",
+          "slug": "berthier-1892-deadeye"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/d7becdf6a5d2f0ec.png",
+              "old": null
+            }
+          ],
+          "name": "Berthier 1892 Marksman",
+          "slug": "berthier-1892-marksman"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/8ae5d7d9f49e565e.png",
+              "old": null
+            }
+          ],
+          "name": "Berthier 1892 Riposte",
+          "slug": "berthier-1892-riposte"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/b17b9ad053bce188.png",
+              "old": null
+            }
+          ],
+          "name": "Bomb Lance",
+          "slug": "bomb-lance"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/6ee721cd4aac5d07.png",
+              "old": null
+            }
+          ],
+          "name": "Bomb Launcher",
+          "slug": "bomb-launcher"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/551667da3fad7748.png",
+              "old": null
+            }
+          ],
+          "name": "Bornheim No. 3",
+          "slug": "bornheim-no-3"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/e747a49a8c3c98b5.png",
+              "old": null
+            }
+          ],
+          "name": "Bornheim No. 3 Extended",
+          "slug": "bornheim-no-3-extended"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/b660ff9dd3ba1e81.png",
+              "old": null
+            }
+          ],
+          "name": "Bornheim No. 3 Match",
+          "slug": "bornheim-no-3-match"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/b5742f51c5c5cb47.png",
+              "old": null
+            }
+          ],
+          "name": "Bornheim No. 3 Silencer",
+          "slug": "bornheim-no-3-silencer"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/9e8ab4c10b6c2387.png",
+              "old": null
+            }
+          ],
+          "name": "Burgess",
+          "slug": "burgess"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/23588528cc81be70.png",
+              "old": null
+            }
+          ],
+          "name": "Burgess Bayonet",
+          "slug": "burgess-bayonet"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/23436ea65f61f2c7.png",
+              "old": null
+            }
+          ],
+          "name": "Burgess Trauma",
+          "slug": "burgess-trauma"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/28d3ef25aad3ad6c.png",
+              "old": null
+            }
+          ],
+          "name": "Cavalry Saber",
+          "slug": "cavalry-saber"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/2c2e460c39912263.png",
+              "old": null
+            }
+          ],
+          "name": "Centennial",
+          "slug": "centennial"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/48498249e11b7e38.png",
+              "old": null
+            }
+          ],
+          "name": "Centennial Pointman",
+          "slug": "centennial-pointman"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/f24e7d3baedc0ff7.png",
+              "old": null
+            }
+          ],
+          "name": "Centennial Shorty",
+          "slug": "centennial-shorty"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/2752254441e1ea02.png",
+              "old": null
+            }
+          ],
+          "name": "Centennial Shorty Silencer",
+          "slug": "centennial-shorty-silencer"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/8b3e80a874d27d9a.png",
+              "old": null
+            }
+          ],
+          "name": "Centennial Sniper",
+          "slug": "centennial-sniper"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/e8c688a855808842.png",
+              "old": null
+            }
+          ],
+          "name": "Centennial Trauma",
+          "slug": "centennial-trauma"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/37188d6c708ae097.png",
+              "old": null
+            }
+          ],
+          "name": "Chu Ko Nu",
+          "slug": "chu-ko-nu"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/2f398200da71a8c3.png",
+              "old": null
+            }
+          ],
+          "name": "Combat Axe",
+          "slug": "combat-axe"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/619af9bc0526be1b.png",
+              "old": null
+            }
+          ],
+          "name": "Conversion",
+          "slug": "conversion"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/7b1c2986993f2d93.png",
+              "old": null
+            }
+          ],
+          "name": "Conversion Chain Pistol",
+          "slug": "conversion-chain-pistol"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/fd430e07cb52efac.png",
+              "old": null
+            }
+          ],
+          "name": "Crossbow",
+          "slug": "crossbow"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/f3b59a7947eb44d4.png",
+              "old": null
+            }
+          ],
+          "name": "Crossbow Deadeye",
+          "slug": "crossbow-deadeye"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/bfea0f912e2231d5.png",
+              "old": null
+            }
+          ],
+          "name": "Derringer Pennyshot",
+          "slug": "derringer-pennyshot"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/70d0475b6fbe6d06.png",
+              "old": null
+            }
+          ],
+          "name": "Dolch 96",
+          "slug": "dolch-96"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/6a73e04b42493e4f.png",
+              "old": null
+            }
+          ],
+          "name": "Dolch 96 Bullseye",
+          "slug": "dolch-96-bullseye"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/ff03e0a36124bab8.png",
+              "old": null
+            }
+          ],
+          "name": "Dolch 96 Claw",
+          "slug": "dolch-96-claw"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/1b4ede3400ee5e4a.png",
+              "old": null
+            }
+          ],
+          "name": "Dolch 96 Precision",
+          "slug": "dolch-96-precision"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/c597f8d44ff7fa72.png",
+              "old": null
+            }
+          ],
+          "name": "Drilling",
+          "slug": "drilling"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/6b732b0479d74aac.png",
+              "old": null
+            }
+          ],
+          "name": "Drilling Hatchet",
+          "slug": "drilling-hatchet"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/7a2fcff8d16d9285.png",
+              "old": null
+            }
+          ],
+          "name": "Drilling Shorty",
+          "slug": "drilling-shorty"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/e629a7308c77d5cf.png",
+              "old": null
+            }
+          ],
+          "name": "Dusters",
+          "slug": "dusters"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/30d30e7057f7ea72.png",
+              "old": null
+            }
+          ],
+          "name": "Flame Rifle",
+          "slug": "flame-rifle"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/f3d8da0fbd213060.png",
+              "old": null
+            }
+          ],
+          "name": "Flare Pistol",
+          "slug": "flare-pistol"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/05113d52c317500b.png",
+              "old": null
+            }
+          ],
+          "name": "Frontier 73C",
+          "slug": "frontier-73c"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/501e54e459d04c9d.png",
+              "old": null
+            }
+          ],
+          "name": "Frontier 73C Marksman",
+          "slug": "frontier-73c-marksman"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/e4c32c790102fbf5.png",
+              "old": null
+            }
+          ],
+          "name": "Frontier 73C Silencer",
+          "slug": "frontier-73c-silencer"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/1659db5404771a3b.png",
+              "old": null
+            }
+          ],
+          "name": "Hand Crossbow",
+          "slug": "hand-crossbow"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/330ce980d1c13d18.png",
+              "old": null
+            }
+          ],
+          "name": "Haymaker",
+          "slug": "haymaker"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/5dc8c2e80ba0b896.png",
+              "old": null
+            }
+          ],
+          "name": "Heavy Knife",
+          "slug": "heavy-knife"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/45d34af5b61b601d.png",
+              "old": null
+            }
+          ],
+          "name": "Homestead 78",
+          "slug": "homestead-78"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/f67758b779cadbc3.png",
+              "old": null
+            }
+          ],
+          "name": "Hunting Bow",
+          "slug": "hunting-bow"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/f8f85d61e8323b2c.png",
+              "old": null
+            }
+          ],
+          "name": "Infantry 73L",
+          "slug": "infantry-73l"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/64dc54cd2e101cbc.png",
+              "old": null
+            }
+          ],
+          "name": "Infantry 73L Bayonet",
+          "slug": "infantry-73l-bayonet"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/85f24c6b6a23af06.png",
+              "old": null
+            }
+          ],
+          "name": "Infantry 73L Sniper",
+          "slug": "infantry-73l-sniper"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/dcfe1bb79c724c99.png",
+              "old": null
+            }
+          ],
+          "name": "Katana",
+          "slug": "katana"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/7bc9de7cd1b01e6d.png",
+              "old": null
+            }
+          ],
+          "name": "Knife",
+          "slug": "knife"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/8fc7ff2f1cdbcde1.png",
+              "old": null
+            }
+          ],
+          "name": "Knuckle Knife",
+          "slug": "knuckle-knife"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/39f758feedcdce1c.png",
+              "old": null
+            }
+          ],
+          "name": "Krag",
+          "slug": "krag"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/3af82556616c0595.png",
+              "old": null
+            }
+          ],
+          "name": "Krag Bayonet",
+          "slug": "krag-bayonet"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/44db5c1a063b9aec.png",
+              "old": null
+            }
+          ],
+          "name": "Krag Silencer",
+          "slug": "krag-silencer"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/6f988e7034cbf425.png",
+              "old": null
+            }
+          ],
+          "name": "Krag Sniper",
+          "slug": "krag-sniper"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/82b61fc43193bbfe.png",
+              "old": null
+            }
+          ],
+          "name": "Lebel 1886",
+          "slug": "lebel-1886"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/b197696fbc56e548.png",
+              "old": null
+            }
+          ],
+          "name": "Lebel 1886 Aperture",
+          "slug": "lebel-1886-aperture"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/4af7dcc18ae5f903.png",
+              "old": null
+            }
+          ],
+          "name": "Lebel 1886 Marksman",
+          "slug": "lebel-1886-marksman"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/8746965a0b8d6a27.png",
+              "old": null
+            }
+          ],
+          "name": "Lebel 1886 Talon",
+          "slug": "lebel-1886-talon"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/ad299ea10e27c3a3.png",
+              "old": null
+            }
+          ],
+          "name": "LeMat",
+          "slug": "lemat"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/37722dbc19a4f5ed.png",
+              "old": null
+            }
+          ],
+          "name": "LeMat Carbine",
+          "slug": "lemat-carbine"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/4e16b000e71e41fb.png",
+              "old": null
+            }
+          ],
+          "name": "LeMat Carbine Marksman",
+          "slug": "lemat-carbine-marksman"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/2cdfcabe6593002c.png",
+              "old": null
+            }
+          ],
+          "name": "Long Derringer",
+          "slug": "long-derringer"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/2729742df28a4baf.png",
+              "old": null
+            }
+          ],
+          "name": "Machete",
+          "slug": "machete"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/8212550bad0d219a.png",
+              "old": null
+            }
+          ],
+          "name": "Mako 1895",
+          "slug": "mako-1895"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/2f484c6346b9fa0c.png",
+              "old": null
+            }
+          ],
+          "name": "Mako 1895 Aperture",
+          "slug": "mako-1895-aperture"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/dcb248aa9d60fd67.png",
+              "old": null
+            }
+          ],
+          "name": "Mako 1895 Claw",
+          "slug": "mako-1895-claw"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/49363aa32fb28554.png",
+              "old": null
+            }
+          ],
+          "name": "Marathon",
+          "slug": "marathon"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/83d10efaa357881f.png",
+              "old": null
+            }
+          ],
+          "name": "Marathon Swift",
+          "slug": "marathon-swift"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/da84f1851d10b33d.png",
+              "old": null
+            }
+          ],
+          "name": "Martini-Henry",
+          "slug": "martini-henry"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/50d076f048d9ae63.png",
+              "old": null
+            }
+          ],
+          "name": "Martini-Henry Deadeye",
+          "slug": "martini-henry-deadeye"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/1f00553f872c03b4.png",
+              "old": null
+            }
+          ],
+          "name": "Martini-Henry Ironside",
+          "slug": "martini-henry-ironside"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/75dfc7528ad6a7de.png",
+              "old": null
+            }
+          ],
+          "name": "Martini-Henry Marksman",
+          "slug": "martini-henry-marksman"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/a63c7c786704a8fe.png",
+              "old": null
+            }
+          ],
+          "name": "Martini-Henry Riposte",
+          "slug": "martini-henry-riposte"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/3f2ebd09819ef79f.png",
+              "old": null
+            }
+          ],
+          "name": "Maynard Sniper",
+          "slug": "maynard-sniper"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/4c64928b92cb289e.png",
+              "old": null
+            }
+          ],
+          "name": "Maynard Sniper Silencer",
+          "slug": "maynard-sniper-silencer"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/ca5cfe203604f12a.png",
+              "old": null
+            }
+          ],
+          "name": "Mosin-Nagant",
+          "slug": "mosin-nagant"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/8f2ae6f4096bf61d.png",
+              "old": null
+            }
+          ],
+          "name": "Mosin-Nagant Avtomat",
+          "slug": "mosin-nagant-avtomat"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/f9baaa7d0cea27aa.png",
+              "old": null
+            }
+          ],
+          "name": "Mosin-Nagant Bayonet",
+          "slug": "mosin-nagant-bayonet"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/38543cd9a472457e.png",
+              "old": null
+            }
+          ],
+          "name": "Mosin-Nagant Sniper",
+          "slug": "mosin-nagant-sniper"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/0bd43c2784ffd4ed.png",
+              "old": null
+            }
+          ],
+          "name": "Mosin Obrez",
+          "slug": "mosin-obrez"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/675d5bf0f7f2906b.png",
+              "old": null
+            }
+          ],
+          "name": "Mosin Obrez Extended",
+          "slug": "mosin-obrez-extended"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/449bc1e5737b0595.png",
+              "old": null
+            }
+          ],
+          "name": "Mosin Obrez Mace",
+          "slug": "mosin-obrez-mace"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/437ebdb5abff3d98.png",
+              "old": null
+            }
+          ],
+          "name": "Mosin Obrez Match",
+          "slug": "mosin-obrez-match"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/3ded5ec765b4d87c.png",
+              "old": null
+            }
+          ],
+          "name": "Mosin Obrez Sharpeye",
+          "slug": "mosin-obrez-sharpeye"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/419ba09bb7543ea9.png",
+              "old": null
+            }
+          ],
+          "name": "Nagant M1895",
+          "slug": "nagant-m1895"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/0710c5b471fd909f.png",
+              "old": null
+            }
+          ],
+          "name": "Nagant M1895 Deadeye",
+          "slug": "nagant-m1895-deadeye"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/51a67938f0e3fde9.png",
+              "old": null
+            }
+          ],
+          "name": "Nagant M1895 Precision",
+          "slug": "nagant-m1895-precision"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/77dabd524799828a.png",
+              "old": null
+            }
+          ],
+          "name": "Nagant M1895 Silencer",
+          "slug": "nagant-m1895-silencer"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/8650257357cd37a8.png",
+              "old": null
+            }
+          ],
+          "name": "New Army",
+          "slug": "new-army"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/d1766bd875f87961.png",
+              "old": null
+            }
+          ],
+          "name": "New Army Swift",
+          "slug": "new-army-swift"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/0597f35cadfd7ef6.png",
+              "old": null
+            }
+          ],
+          "name": "Nitro Express",
+          "slug": "nitro-express"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/6d4f57cca4cf32fb.png",
+              "old": null
+            }
+          ],
+          "name": "Officer",
+          "slug": "officer"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/8b58ff80f7074ad3.png",
+              "old": null
+            }
+          ],
+          "name": "Officer Brawler",
+          "slug": "officer-brawler"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/eb52e7a531d0f6f6.png",
+              "old": null
+            }
+          ],
+          "name": "Officer Carbine",
+          "slug": "officer-carbine"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/c3b1342cdefb69f1.png",
+              "old": null
+            }
+          ],
+          "name": "Officer Carbine Deadeye",
+          "slug": "officer-carbine-deadeye"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/50facd940349be62.png",
+              "old": null
+            }
+          ],
+          "name": "Pax",
+          "slug": "pax"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/0cf4455b97a4a63e.png",
+              "old": null
+            }
+          ],
+          "name": "Pax Claw",
+          "slug": "pax-claw"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/fee5b659ca4013f2.png",
+              "old": null
+            }
+          ],
+          "name": "Pax Trueshot",
+          "slug": "pax-trueshot"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/c1f2872b17b49206.png",
+              "old": null
+            }
+          ],
+          "name": "Quad Derringer",
+          "slug": "quad-derringer"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/8ff14c1d93c85131.png",
+              "old": null
+            }
+          ],
+          "name": "Railroad Hammer",
+          "slug": "railroad-hammer"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/d3b0ed5b849caab2.png",
+              "old": null
+            }
+          ],
+          "name": "Ranger 73",
+          "slug": "ranger-73"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/75e0ab1136255a55.png",
+              "old": null
+            }
+          ],
+          "name": "Ranger 73 Aperture",
+          "slug": "ranger-73-aperture"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/d8593ed6ceee885c.png",
+              "old": null
+            }
+          ],
+          "name": "Ranger 73 Swift",
+          "slug": "ranger-73-swift"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/a64ac03729761d3f.png",
+              "old": null
+            }
+          ],
+          "name": "Ranger 73 Talon",
+          "slug": "ranger-73-talon"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/01867c3b94ca61df.png",
+              "old": null
+            }
+          ],
+          "name": "Rival 78",
+          "slug": "rival-78"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/3c0e4a6cae5bc9b2.png",
+              "old": null
+            }
+          ],
+          "name": "Rival 78 Mace",
+          "slug": "rival-78-mace"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/4047135d030f2291.png",
+              "old": null
+            }
+          ],
+          "name": "Rival 78 Shorty",
+          "slug": "rival-78-shorty"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/a7a3473259c0e93a.png",
+              "old": null
+            }
+          ],
+          "name": "Rival 78 Trauma",
+          "slug": "rival-78-trauma"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/4fded7f036d8eb01.png",
+              "old": null
+            }
+          ],
+          "name": "Romero 77",
+          "slug": "romero-77"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/d8895974713b6351.png",
+              "old": null
+            }
+          ],
+          "name": "Romero 77 Alamo",
+          "slug": "romero-77-alamo"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/d8a8512e7e5238d5.png",
+              "old": null
+            }
+          ],
+          "name": "Romero 77 Hatchet",
+          "slug": "romero-77-hatchet"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/366381db3eb0a772.png",
+              "old": null
+            }
+          ],
+          "name": "Romero 77 Shorty",
+          "slug": "romero-77-shorty"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/2c363733aab1273e.png",
+              "old": null
+            }
+          ],
+          "name": "Romero 77 Talon",
+          "slug": "romero-77-talon"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/451c5000d2b87598.png",
+              "old": null
+            }
+          ],
+          "name": "Scottfield",
+          "slug": "scottfield"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/f929fbee6be21f86.png",
+              "old": null
+            }
+          ],
+          "name": "Scottfield Brawler",
+          "slug": "scottfield-brawler"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/7a9e40e561e2fb82.png",
+              "old": null
+            }
+          ],
+          "name": "Scottfield Precision",
+          "slug": "scottfield-precision"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/533cf85d564df573.png",
+              "old": null
+            }
+          ],
+          "name": "Scottfield Spitfire",
+          "slug": "scottfield-spitfire"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/6ec870ece8e4ea27.png",
+              "old": null
+            }
+          ],
+          "name": "Scottfield Swift",
+          "slug": "scottfield-swift"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/b3cf1678a2ee6d85.png",
+              "old": null
+            }
+          ],
+          "name": "Shredder",
+          "slug": "shredder"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/d189d11dc7df9d9d.png",
+              "old": null
+            }
+          ],
+          "name": "Slate",
+          "slug": "slate"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/26d73c2d7c207323.png",
+              "old": null
+            }
+          ],
+          "name": "Slate Riposte",
+          "slug": "slate-riposte"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/bf75b48d045f3d82.png",
+              "old": null
+            }
+          ],
+          "name": "Sparks",
+          "slug": "sparks"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/f6b78a281fb0a692.png",
+              "old": null
+            }
+          ],
+          "name": "Sparks Pistol",
+          "slug": "sparks-pistol"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/0fd6158d513a2fee.png",
+              "old": null
+            }
+          ],
+          "name": "Sparks Pistol Silencer",
+          "slug": "sparks-pistol-silencer"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/17538a5dd54b25fd.png",
+              "old": null
+            }
+          ],
+          "name": "Sparks Silencer",
+          "slug": "sparks-silencer"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/88905d9f12e821f6.png",
+              "old": null
+            }
+          ],
+          "name": "Sparks Sniper",
+          "slug": "sparks-sniper"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/4bd85603f11a618d.png",
+              "old": null
+            }
+          ],
+          "name": "Specter 1882",
+          "slug": "specter-1882"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/b8ec6bc7d00f4dc4.png",
+              "old": null
+            }
+          ],
+          "name": "Specter 1882 Bayonet",
+          "slug": "specter-1882-bayonet"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/5497e98cb1e067d7.png",
+              "old": null
+            }
+          ],
+          "name": "Specter 1882 Shorty",
+          "slug": "specter-1882-shorty"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/6cf1aedd4495305d.png",
+              "old": null
+            }
+          ],
+          "name": "Springfield 1866",
+          "slug": "springfield-1866"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/b4a13b3e64d63595.png",
+              "old": null
+            }
+          ],
+          "name": "Springfield 1866 Bayonet",
+          "slug": "springfield-1866-bayonet"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/3a7e808ce5535815.png",
+              "old": null
+            }
+          ],
+          "name": "Springfield 1866 Bullseye",
+          "slug": "springfield-1866-bullseye"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/fa21f17cbc07b3db.png",
+              "old": null
+            }
+          ],
+          "name": "Springfield 1866 Marksman",
+          "slug": "springfield-1866-marksman"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/4b209b8db5c5036d.png",
+              "old": null
+            }
+          ],
+          "name": "Springfield 1866 Shorty",
+          "slug": "springfield-1866-shorty"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/45a4eb29cb6920a7.png",
+              "old": null
+            }
+          ],
+          "name": "Springfield 1866 Striker",
+          "slug": "springfield-1866-striker"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/61d9d7887df5dfee.png",
+              "old": null
+            }
+          ],
+          "name": "Terminus",
+          "slug": "terminus"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/432f39801f335424.png",
+              "old": null
+            }
+          ],
+          "name": "Terminus Shorty",
+          "slug": "terminus-shorty"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/5dcca5e1d65dcda8.png",
+              "old": null
+            }
+          ],
+          "name": "Throwing Axes",
+          "slug": "throwing-axes"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/be145126480f7747.png",
+              "old": null
+            }
+          ],
+          "name": "Throwing Knives",
+          "slug": "throwing-knives"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/39dea0be7f8d0384.png",
+              "old": null
+            }
+          ],
+          "name": "Throwing Spear",
+          "slug": "throwing-spear"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/9c18c2ef538a1c7f.png",
+              "old": null
+            }
+          ],
+          "name": "Uppercut",
+          "slug": "uppercut"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/ca494e26ccc12e07.png",
+              "old": null
+            }
+          ],
+          "name": "Uppercut Deadeye",
+          "slug": "uppercut-deadeye"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/770fca902f8db1b9.png",
+              "old": null
+            }
+          ],
+          "name": "Uppercut Precision",
+          "slug": "uppercut-precision"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/8dc5200c9b68d2cf.png",
+              "old": null
+            }
+          ],
+          "name": "Vandal 73C",
+          "slug": "vandal-73c"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/0c1f2f5f218fc9c0.png",
+              "old": null
+            }
+          ],
+          "name": "Vandal 73C Bullseye",
+          "slug": "vandal-73c-bullseye"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/57d2a55ad6f7abd4.png",
+              "old": null
+            }
+          ],
+          "name": "Vandal 73C Striker",
+          "slug": "vandal-73c-striker"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/b06be525930f1d05.png",
+              "old": null
+            }
+          ],
+          "name": "Vetterli 71",
+          "slug": "vetterli-71"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/841fab7807fb3cbd.png",
+              "old": null
+            }
+          ],
+          "name": "Vetterli 71 Bayonet",
+          "slug": "vetterli-71-bayonet"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/2a8389914df4bb03.png",
+              "old": null
+            }
+          ],
+          "name": "Vetterli 71 Cyclone",
+          "slug": "vetterli-71-cyclone"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/e38e014cffd6196b.png",
+              "old": null
+            }
+          ],
+          "name": "Vetterli 71 Deadeye",
+          "slug": "vetterli-71-deadeye"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/0614f7da33fce398.png",
+              "old": null
+            }
+          ],
+          "name": "Vetterli 71 Marksman",
+          "slug": "vetterli-71-marksman"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/7080dfe6dda19648.png",
+              "old": null
+            }
+          ],
+          "name": "Vetterli 71 Silencer",
+          "slug": "vetterli-71-silencer"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/808b61216c7c44f4.png",
+              "old": null
+            }
+          ],
+          "name": "Wildland",
+          "slug": "wildland"
+        }
+      ],
+      "removed": []
+    },
+    "world": {
+      "added": [],
+      "changed": [
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/cd7c7faf183a83f2.png",
+              "old": null
+            }
+          ],
+          "name": "Bear Trap",
+          "slug": "bear-trap"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/5efd8599ff8a64af.png",
+              "old": null
+            }
+          ],
+          "name": "Maxim M1895",
+          "slug": "maxim-m1895"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/2947f07e50d933fb.png",
+              "old": null
+            }
+          ],
+          "name": "Shovel",
+          "slug": "shovel"
+        },
+        {
+          "fields": [
+            {
+              "field": "icon",
+              "new": "/icons/d090940d810312b9.png",
+              "old": null
+            }
+          ],
+          "name": "Sledgehammer",
+          "slug": "sledgehammer"
+        }
+      ],
+      "removed": []
+    }
+  },
+  "checked": 169,
+  "http": {
+    "changed": 0,
+    "downloaded": 0,
+    "not_modified": 0,
+    "requests": 0
+  },
+  "patch": "2.9.1.35",
+  "removed": 0,
+  "run_at": "2026-12-01T00:09:25Z",
+  "source": "primary"
+}

@@ -1,0 +1,22 @@
+{
+  "mismatch": [],
+  "ok": 146,
+  "rule": "round_half_down(perHitDamage x zones.torso_upper[damageSource] x falloff(10 m)) x pellets == displayDamage",
+  "skipped": [
+    "baseball-bat",
+    "bomb-lance",
+    "bomb-launcher",
+    "cavalry-saber",
+    "combat-axe",
+    "dusters",
+    "flame-rifle",
+    "flare-pistol",
+    "heavy-knife",
+    "katana",
+    "knife",
+    "knuckle-knife",
+    "machete",
+    "railroad-hammer",
+    "throwing-axes"
+  ]
+}

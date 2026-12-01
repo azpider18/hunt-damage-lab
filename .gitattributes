@@ -1,0 +1,5 @@
+# keep LF in the repository on every OS (no CRLF warnings, same bytes as the gist)
+* text=auto eol=lf
+*.ps1 text eol=crlf
+*.webp binary
+*.png binary

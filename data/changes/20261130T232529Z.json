@@ -1,0 +1,86 @@
+{
+  "added": 8,
+  "by_collection": {
+    "constants": {
+      "added": 1,
+      "changed": 0,
+      "checked": 1,
+      "removed": 0
+    },
+    "weapons": {
+      "added": 0,
+      "changed": 0,
+      "checked": 10,
+      "removed": 0
+    },
+    "world": {
+      "added": 7,
+      "changed": 0,
+      "checked": 7,
+      "removed": 0
+    }
+  },
+  "changed": 0,
+  "changes": {
+    "constants": {
+      "added": [
+        {
+          "name": null,
+          "slug": "hunter"
+        }
+      ],
+      "changed": [],
+      "removed": []
+    },
+    "weapons": {
+      "added": [],
+      "changed": [],
+      "removed": []
+    },
+    "world": {
+      "added": [
+        {
+          "name": "Maxim M1895",
+          "slug": "maxim-m1895"
+        },
+        {
+          "name": "Shovel",
+          "slug": "shovel"
+        },
+        {
+          "name": "Sledgehammer",
+          "slug": "sledgehammer"
+        },
+        {
+          "name": "Bear Trap",
+          "slug": "bear-trap"
+        },
+        {
+          "name": "Powder Keg",
+          "slug": "powder-keg"
+        },
+        {
+          "name": "Lantern",
+          "slug": "lantern"
+        },
+        {
+          "name": "Water Bottle",
+          "slug": "water-bottle"
+        }
+      ],
+      "changed": [],
+      "removed": []
+    }
+  },
+  "checked": 18,
+  "http": {
+    "changed": 10,
+    "downloaded": 10,
+    "not_modified": 13,
+    "requests": 23
+  },
+  "patch": "2.9.1.35",
+  "removed": 0,
+  "run_at": "2026-11-30T23:25:29Z",
+  "source": "primary"
+}

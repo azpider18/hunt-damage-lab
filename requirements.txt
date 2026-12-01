@@ -1,0 +1,3 @@
+# The scraper itself uses only the Python standard library (>=3.10).
+# Optional: crops the padding of oversized weapon pictures (scraper/assets.py).
+pillow>=10

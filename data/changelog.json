@@ -1,0 +1,69 @@
+[
+  {
+    "added": 161,
+    "changed": 0,
+    "file": "changes/20261130T231312Z.json",
+    "patch": "2.9.1.35",
+    "removed": 0,
+    "run_at": "2026-11-30T23:13:12Z",
+    "source": "primary"
+  },
+  {
+    "added": 8,
+    "by_collection": {
+      "constants": {
+        "added": 1,
+        "changed": 0,
+        "checked": 1,
+        "removed": 0
+      },
+      "weapons": {
+        "added": 0,
+        "changed": 0,
+        "checked": 10,
+        "removed": 0
+      },
+      "world": {
+        "added": 7,
+        "changed": 0,
+        "checked": 7,
+        "removed": 0
+      }
+    },
+    "changed": 0,
+    "file": "changes/20261130T232529Z.json",
+    "patch": "2.9.1.35",
+    "removed": 0,
+    "run_at": "2026-11-30T23:25:29Z",
+    "source": "primary"
+  },
+  {
+    "added": 0,
+    "by_collection": {
+      "constants": {
+        "added": 0,
+        "changed": 0,
+        "checked": 1,
+        "removed": 0
+      },
+      "weapons": {
+        "added": 0,
+        "changed": 161,
+        "checked": 161,
+        "removed": 0
+      },
+      "world": {
+        "added": 0,
+        "changed": 4,
+        "checked": 7,
+        "removed": 0
+      }
+    },
+    "changed": 165,
+    "file": "changes/20261201T000925Z.json",
+    "patch": "2.9.1.35",
+    "removed": 0,
+    "run_at": "2026-12-01T00:09:25Z",
+    "source": "primary"
+  }
+]

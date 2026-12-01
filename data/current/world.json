@@ -1,0 +1,343 @@
+{
+  "bear-trap": {
+    "_patch": "2.9.1.35",
+    "_source_id": "removed",
+    "attacks": [
+      {
+        "collision": "swing",
+        "damage": 35,
+        "id": "light",
+        "maxHitEntities": 1,
+        "source": "MeleeBlunt"
+      },
+      {
+        "collision": "swing",
+        "damage": 75,
+        "id": "heavy",
+        "maxHitEntities": 1,
+        "source": "MeleeBlunt"
+      }
+    ],
+    "burnIntensity": null,
+    "characteristics": {
+      "disarmSec": 1,
+      "noiseRadiusM": 5
+    },
+    "description": "This portable foothold trap clamps loudly shut when its trigger plate is touched, inflicting bleeding damage on its victim.",
+    "gameName": "Bear Trap World",
+    "icon": "/icons/cd7c7faf183a83f2.png",
+    "id": "bear-trap-world",
+    "kind": "trap",
+    "name": "Bear Trap",
+    "payload": {
+      "damage": 54,
+      "damageType": "Physical",
+      "instigator": "Player",
+      "soundRadiusM": null,
+      "source": "Beartrap"
+    },
+    "throwPhysics": null,
+    "traitEffects": null
+  },
+  "lantern": {
+    "_patch": "2.9.1.35",
+    "_source_id": "removed",
+    "attacks": [
+      {
+        "damage": 5,
+        "id": "throw",
+        "source": "ProjectileImpact"
+      },
+      {
+        "damage": 50,
+        "id": "throwUnlit",
+        "source": "MeleeBlunt"
+      },
+      {
+        "collision": "swing",
+        "damage": 15,
+        "id": "light",
+        "maxHitEntities": 1,
+        "source": "MeleeBlunt"
+      },
+      {
+        "collision": "swing",
+        "damage": 30,
+        "id": "heavy",
+        "maxHitEntities": 1,
+        "source": "MeleeBlunt"
+      }
+    ],
+    "burnIntensity": 11,
+    "characteristics": {
+      "fireRadiusM": 2.5,
+      "fireSec": 30,
+      "lightRadiusM": 7
+    },
+    "description": null,
+    "gameName": "Lantern",
+    "id": "lantern",
+    "kind": "utility",
+    "name": "Lantern",
+    "payload": null,
+    "throwPhysics": {
+      "defusable": false,
+      "defuseRangeM": null,
+      "launchSpeedMs": 12,
+      "massKg": 1.8
+    },
+    "traitEffects": [
+      {
+        "stat": "launchSpeedMs",
+        "trait": "Pitcher",
+        "unit": "m/s",
+        "with": 13,
+        "without": 12
+      }
+    ]
+  },
+  "maxim-m1895": {
+    "_patch": "2.9.1.35",
+    "_source_id": "removed",
+    "actionType": "auto",
+    "ammo": null,
+    "ammoLoaded": 50,
+    "ammoOptions": [],
+    "ammoReserve": 0,
+    "baseDamage": 97,
+    "cardStats": {},
+    "customAmmoSlots": null,
+    "cycleTime": 0.11,
+    "damageFalloff": 40,
+    "damageSource": "LongBullet",
+    "displayDamage": 126,
+    "dropRange": null,
+    "falloffCurve": [
+      [
+        40,
+        1
+      ],
+      [
+        90,
+        0.62
+      ],
+      [
+        200,
+        0.53
+      ]
+    ],
+    "familyId": null,
+    "familyName": null,
+    "gameName": "Maxim M1895",
+    "hipSpread": 30,
+    "icon": "/icons/5efd8599ff8a64af.png",
+    "id": "maxim-m1895",
+    "kind": "ranged",
+    "meleeDamage": {
+      "heavy": 54,
+      "light": 27
+    },
+    "muzzleVelocity": 744,
+    "name": "Maxim M1895",
+    "pellets": null,
+    "penetration": null,
+    "perHitDamage": 97,
+    "priceDollars": null,
+    "recoil": 4,
+    "releasePack": null,
+    "reloadTime": null,
+    "rpm": 484.7,
+    "section": "rifle",
+    "slots": null,
+    "sway": 0.6,
+    "torsoMultiplier": 1.3,
+    "unlockRank": null,
+    "unobtainable": null,
+    "weaponType": "Rifle",
+    "zeroRange": 65
+  },
+  "powder-keg": {
+    "_patch": "2.9.1.35",
+    "_source_id": "removed",
+    "attacks": [
+      {
+        "collision": "swing",
+        "damage": 35,
+        "id": "light",
+        "maxHitEntities": 1,
+        "source": "MeleeBlunt"
+      },
+      {
+        "collision": "swing",
+        "damage": 100,
+        "id": "heavy",
+        "maxHitEntities": 1,
+        "source": "MeleeBlunt"
+      }
+    ],
+    "burnIntensity": null,
+    "characteristics": {
+      "fuseSec": 2.5
+    },
+    "description": null,
+    "gameName": "Powder Keg",
+    "id": "powder-keg",
+    "kind": "trap",
+    "name": "Powder Keg",
+    "payload": {
+      "damage": 400,
+      "damageType": "Physical",
+      "instigator": "Unknown",
+      "radiusM": 5,
+      "soundRadiusM": 30,
+      "source": "Explosion",
+      "tiers": null
+    },
+    "throwPhysics": null,
+    "traitEffects": null
+  },
+  "shovel": {
+    "_patch": "2.9.1.35",
+    "_source_id": "removed",
+    "actionType": "blunt",
+    "ammo": null,
+    "ammoLoaded": null,
+    "ammoOptions": [],
+    "ammoReserve": null,
+    "baseDamage": 180,
+    "cardStats": {},
+    "customAmmoSlots": null,
+    "cycleTime": null,
+    "damageFalloff": null,
+    "damageSource": null,
+    "displayDamage": null,
+    "dropRange": null,
+    "falloffCurve": null,
+    "familyId": null,
+    "familyName": null,
+    "gameName": "Shovel",
+    "hipSpread": null,
+    "icon": "/icons/2947f07e50d933fb.png",
+    "id": "shovel",
+    "kind": "melee",
+    "meleeDamage": {
+      "heavy": 162,
+      "light": 60
+    },
+    "muzzleVelocity": null,
+    "name": "Shovel",
+    "pellets": null,
+    "penetration": null,
+    "perHitDamage": null,
+    "priceDollars": null,
+    "recoil": null,
+    "releasePack": null,
+    "reloadTime": null,
+    "rpm": null,
+    "section": "melee",
+    "slots": null,
+    "sway": null,
+    "torsoMultiplier": null,
+    "unlockRank": null,
+    "unobtainable": null,
+    "weaponType": "Sword",
+    "zeroRange": null
+  },
+  "sledgehammer": {
+    "_patch": "2.9.1.35",
+    "_source_id": "removed",
+    "actionType": "blunt",
+    "ammo": null,
+    "ammoLoaded": null,
+    "ammoOptions": [],
+    "ammoReserve": null,
+    "baseDamage": 290,
+    "cardStats": {},
+    "customAmmoSlots": null,
+    "cycleTime": null,
+    "damageFalloff": null,
+    "damageSource": null,
+    "displayDamage": null,
+    "dropRange": null,
+    "falloffCurve": null,
+    "familyId": null,
+    "familyName": null,
+    "gameName": "Sledgehammer",
+    "hipSpread": null,
+    "icon": "/icons/d090940d810312b9.png",
+    "id": "sledgehammer",
+    "kind": "melee",
+    "meleeDamage": {
+      "heavy": 261,
+      "light": 153
+    },
+    "muzzleVelocity": null,
+    "name": "Sledgehammer",
+    "pellets": null,
+    "penetration": null,
+    "perHitDamage": null,
+    "priceDollars": null,
+    "recoil": null,
+    "releasePack": null,
+    "reloadTime": null,
+    "rpm": null,
+    "section": "melee",
+    "slots": null,
+    "sway": null,
+    "torsoMultiplier": null,
+    "unlockRank": null,
+    "unobtainable": null,
+    "weaponType": "Sword",
+    "zeroRange": null
+  },
+  "water-bottle": {
+    "_patch": "2.9.1.35",
+    "_source_id": "removed",
+    "attacks": [
+      {
+        "damage": 72,
+        "id": "throw",
+        "source": "WaterBottleImpact"
+      },
+      {
+        "collision": "swing",
+        "damage": 15,
+        "id": "light",
+        "maxHitEntities": 1,
+        "source": "MeleeBlunt"
+      },
+      {
+        "collision": "swing",
+        "damage": 75,
+        "id": "heavy",
+        "maxHitEntities": 1,
+        "source": "WaterBottleMelee"
+      }
+    ],
+    "burnIntensity": null,
+    "characteristics": {
+      "splashRadiusM": 1.5
+    },
+    "description": null,
+    "gameName": "Water Bottle",
+    "id": "water-bottle",
+    "kind": "utility",
+    "name": "Water Bottle",
+    "payload": null,
+    "throwPhysics": {
+      "defusable": false,
+      "defuseRangeM": null,
+      "launchSpeedMs": 15,
+      "massKg": 1.3
+    },
+    "traitEffects": [
+      {
+        "stat": "launchSpeedMs",
+        "trait": "Pitcher",
+        "unit": "m/s",
+        "with": 17,
+        "without": 15
+      }
+    ]
+  }
+}

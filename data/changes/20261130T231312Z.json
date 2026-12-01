@@ -1,0 +1,660 @@
+{
+  "added": [
+    {
+      "name": "Burgess",
+      "slug": "burgess"
+    },
+    {
+      "name": "Burgess Bayonet",
+      "slug": "burgess-bayonet"
+    },
+    {
+      "name": "Burgess Trauma",
+      "slug": "burgess-trauma"
+    },
+    {
+      "name": "Long Derringer",
+      "slug": "long-derringer"
+    },
+    {
+      "name": "1865 Carbine",
+      "slug": "1865-carbine"
+    },
+    {
+      "name": "1865 Carbine Aperture",
+      "slug": "1865-carbine-aperture"
+    },
+    {
+      "name": "1865 Carbine Silencer",
+      "slug": "1865-carbine-silencer"
+    },
+    {
+      "name": "Berthier 1892",
+      "slug": "berthier-1892"
+    },
+    {
+      "name": "Berthier 1892 Deadeye",
+      "slug": "berthier-1892-deadeye"
+    },
+    {
+      "name": "Berthier 1892 Marksman",
+      "slug": "berthier-1892-marksman"
+    },
+    {
+      "name": "Berthier 1892 Riposte",
+      "slug": "berthier-1892-riposte"
+    },
+    {
+      "name": "Centennial",
+      "slug": "centennial"
+    },
+    {
+      "name": "Centennial Pointman",
+      "slug": "centennial-pointman"
+    },
+    {
+      "name": "Centennial Shorty",
+      "slug": "centennial-shorty"
+    },
+    {
+      "name": "Centennial Shorty Silencer",
+      "slug": "centennial-shorty-silencer"
+    },
+    {
+      "name": "Centennial Sniper",
+      "slug": "centennial-sniper"
+    },
+    {
+      "name": "Centennial Trauma",
+      "slug": "centennial-trauma"
+    },
+    {
+      "name": "Wildland",
+      "slug": "wildland"
+    },
+    {
+      "name": "Drilling",
+      "slug": "drilling"
+    },
+    {
+      "name": "Drilling Hatchet",
+      "slug": "drilling-hatchet"
+    },
+    {
+      "name": "Drilling Shorty",
+      "slug": "drilling-shorty"
+    },
+    {
+      "name": "Flame Rifle",
+      "slug": "flame-rifle"
+    },
+    {
+      "name": "Frontier 73C",
+      "slug": "frontier-73c"
+    },
+    {
+      "name": "Frontier 73C Marksman",
+      "slug": "frontier-73c-marksman"
+    },
+    {
+      "name": "Frontier 73C Silencer",
+      "slug": "frontier-73c-silencer"
+    },
+    {
+      "name": "Vandal 73C",
+      "slug": "vandal-73c"
+    },
+    {
+      "name": "Vandal 73C Bullseye",
+      "slug": "vandal-73c-bullseye"
+    },
+    {
+      "name": "Vandal 73C Striker",
+      "slug": "vandal-73c-striker"
+    },
+    {
+      "name": "Infantry 73L",
+      "slug": "infantry-73l"
+    },
+    {
+      "name": "Infantry 73L Bayonet",
+      "slug": "infantry-73l-bayonet"
+    },
+    {
+      "name": "Infantry 73L Sniper",
+      "slug": "infantry-73l-sniper"
+    },
+    {
+      "name": "Krag",
+      "slug": "krag"
+    },
+    {
+      "name": "Krag Bayonet",
+      "slug": "krag-bayonet"
+    },
+    {
+      "name": "Krag Silencer",
+      "slug": "krag-silencer"
+    },
+    {
+      "name": "Krag Sniper",
+      "slug": "krag-sniper"
+    },
+    {
+      "name": "Lebel 1886",
+      "slug": "lebel-1886"
+    },
+    {
+      "name": "Lebel 1886 Aperture",
+      "slug": "lebel-1886-aperture"
+    },
+    {
+      "name": "Lebel 1886 Marksman",
+      "slug": "lebel-1886-marksman"
+    },
+    {
+      "name": "Lebel 1886 Talon",
+      "slug": "lebel-1886-talon"
+    },
+    {
+      "name": "LeMat Carbine",
+      "slug": "lemat-carbine"
+    },
+    {
+      "name": "LeMat Carbine Marksman",
+      "slug": "lemat-carbine-marksman"
+    },
+    {
+      "name": "LeMat",
+      "slug": "lemat"
+    },
+    {
+      "name": "Haymaker",
+      "slug": "haymaker"
+    },
+    {
+      "name": "Mako 1895",
+      "slug": "mako-1895"
+    },
+    {
+      "name": "Mako 1895 Aperture",
+      "slug": "mako-1895-aperture"
+    },
+    {
+      "name": "Mako 1895 Claw",
+      "slug": "mako-1895-claw"
+    },
+    {
+      "name": "Marathon",
+      "slug": "marathon"
+    },
+    {
+      "name": "Marathon Swift",
+      "slug": "marathon-swift"
+    },
+    {
+      "name": "Martini-Henry",
+      "slug": "martini-henry"
+    },
+    {
+      "name": "Martini-Henry Deadeye",
+      "slug": "martini-henry-deadeye"
+    },
+    {
+      "name": "Martini-Henry Ironside",
+      "slug": "martini-henry-ironside"
+    },
+    {
+      "name": "Martini-Henry Marksman",
+      "slug": "martini-henry-marksman"
+    },
+    {
+      "name": "Martini-Henry Riposte",
+      "slug": "martini-henry-riposte"
+    },
+    {
+      "name": "Maynard Sniper",
+      "slug": "maynard-sniper"
+    },
+    {
+      "name": "Maynard Sniper Silencer",
+      "slug": "maynard-sniper-silencer"
+    },
+    {
+      "name": "Mosin-Nagant",
+      "slug": "mosin-nagant"
+    },
+    {
+      "name": "Mosin-Nagant Avtomat",
+      "slug": "mosin-nagant-avtomat"
+    },
+    {
+      "name": "Mosin-Nagant Bayonet",
+      "slug": "mosin-nagant-bayonet"
+    },
+    {
+      "name": "Mosin-Nagant Sniper",
+      "slug": "mosin-nagant-sniper"
+    },
+    {
+      "name": "Mosin Obrez",
+      "slug": "mosin-obrez"
+    },
+    {
+      "name": "Mosin Obrez Extended",
+      "slug": "mosin-obrez-extended"
+    },
+    {
+      "name": "Mosin Obrez Mace",
+      "slug": "mosin-obrez-mace"
+    },
+    {
+      "name": "Mosin Obrez Match",
+      "slug": "mosin-obrez-match"
+    },
+    {
+      "name": "Mosin Obrez Sharpeye",
+      "slug": "mosin-obrez-sharpeye"
+    },
+    {
+      "name": "Nitro Express",
+      "slug": "nitro-express"
+    },
+    {
+      "name": "Officer Carbine",
+      "slug": "officer-carbine"
+    },
+    {
+      "name": "Officer Carbine Deadeye",
+      "slug": "officer-carbine-deadeye"
+    },
+    {
+      "name": "Officer",
+      "slug": "officer"
+    },
+    {
+      "name": "Officer Brawler",
+      "slug": "officer-brawler"
+    },
+    {
+      "name": "Ranger 73",
+      "slug": "ranger-73"
+    },
+    {
+      "name": "Ranger 73 Aperture",
+      "slug": "ranger-73-aperture"
+    },
+    {
+      "name": "Ranger 73 Swift",
+      "slug": "ranger-73-swift"
+    },
+    {
+      "name": "Ranger 73 Talon",
+      "slug": "ranger-73-talon"
+    },
+    {
+      "name": "Sparks",
+      "slug": "sparks"
+    },
+    {
+      "name": "Sparks Silencer",
+      "slug": "sparks-silencer"
+    },
+    {
+      "name": "Sparks Sniper",
+      "slug": "sparks-sniper"
+    },
+    {
+      "name": "Sparks Pistol",
+      "slug": "sparks-pistol"
+    },
+    {
+      "name": "Sparks Pistol Silencer",
+      "slug": "sparks-pistol-silencer"
+    },
+    {
+      "name": "Springfield 1866",
+      "slug": "springfield-1866"
+    },
+    {
+      "name": "Springfield 1866 Bayonet",
+      "slug": "springfield-1866-bayonet"
+    },
+    {
+      "name": "Springfield 1866 Marksman",
+      "slug": "springfield-1866-marksman"
+    },
+    {
+      "name": "Springfield 1866 Shorty",
+      "slug": "springfield-1866-shorty"
+    },
+    {
+      "name": "Springfield 1866 Bullseye",
+      "slug": "springfield-1866-bullseye"
+    },
+    {
+      "name": "Springfield 1866 Striker",
+      "slug": "springfield-1866-striker"
+    },
+    {
+      "name": "1890 Cavalry",
+      "slug": "1890-cavalry"
+    },
+    {
+      "name": "Vetterli 71",
+      "slug": "vetterli-71"
+    },
+    {
+      "name": "Vetterli 71 Bayonet",
+      "slug": "vetterli-71-bayonet"
+    },
+    {
+      "name": "Vetterli 71 Cyclone",
+      "slug": "vetterli-71-cyclone"
+    },
+    {
+      "name": "Vetterli 71 Deadeye",
+      "slug": "vetterli-71-deadeye"
+    },
+    {
+      "name": "Vetterli 71 Marksman",
+      "slug": "vetterli-71-marksman"
+    },
+    {
+      "name": "Vetterli 71 Silencer",
+      "slug": "vetterli-71-silencer"
+    },
+    {
+      "name": "Auto-4 Shorty",
+      "slug": "auto-4-shorty"
+    },
+    {
+      "name": "Auto-5",
+      "slug": "auto-5"
+    },
+    {
+      "name": "Homestead 78",
+      "slug": "homestead-78"
+    },
+    {
+      "name": "Rival 78",
+      "slug": "rival-78"
+    },
+    {
+      "name": "Rival 78 Mace",
+      "slug": "rival-78-mace"
+    },
+    {
+      "name": "Rival 78 Shorty",
+      "slug": "rival-78-shorty"
+    },
+    {
+      "name": "Rival 78 Trauma",
+      "slug": "rival-78-trauma"
+    },
+    {
+      "name": "Romero 77",
+      "slug": "romero-77"
+    },
+    {
+      "name": "Romero 77 Alamo",
+      "slug": "romero-77-alamo"
+    },
+    {
+      "name": "Romero 77 Hatchet",
+      "slug": "romero-77-hatchet"
+    },
+    {
+      "name": "Romero 77 Shorty",
+      "slug": "romero-77-shorty"
+    },
+    {
+      "name": "Romero 77 Talon",
+      "slug": "romero-77-talon"
+    },
+    {
+      "name": "Slate",
+      "slug": "slate"
+    },
+    {
+      "name": "Slate Riposte",
+      "slug": "slate-riposte"
+    },
+    {
+      "name": "Specter 1882",
+      "slug": "specter-1882"
+    },
+    {
+      "name": "Specter 1882 Bayonet",
+      "slug": "specter-1882-bayonet"
+    },
+    {
+      "name": "Specter 1882 Shorty",
+      "slug": "specter-1882-shorty"
+    },
+    {
+      "name": "Terminus",
+      "slug": "terminus"
+    },
+    {
+      "name": "Terminus Shorty",
+      "slug": "terminus-shorty"
+    },
+    {
+      "name": "Bornheim No. 3",
+      "slug": "bornheim-no-3"
+    },
+    {
+      "name": "Bornheim No. 3 Extended",
+      "slug": "bornheim-no-3-extended"
+    },
+    {
+      "name": "Bornheim No. 3 Match",
+      "slug": "bornheim-no-3-match"
+    },
+    {
+      "name": "Bornheim No. 3 Silencer",
+      "slug": "bornheim-no-3-silencer"
+    },
+    {
+      "name": "Conversion",
+      "slug": "conversion"
+    },
+    {
+      "name": "Conversion Chain Pistol",
+      "slug": "conversion-chain-pistol"
+    },
+    {
+      "name": "Derringer Pennyshot",
+      "slug": "derringer-pennyshot"
+    },
+    {
+      "name": "Quad Derringer",
+      "slug": "quad-derringer"
+    },
+    {
+      "name": "Dolch 96",
+      "slug": "dolch-96"
+    },
+    {
+      "name": "Dolch 96 Bullseye",
+      "slug": "dolch-96-bullseye"
+    },
+    {
+      "name": "Dolch 96 Claw",
+      "slug": "dolch-96-claw"
+    },
+    {
+      "name": "Dolch 96 Precision",
+      "slug": "dolch-96-precision"
+    },
+    {
+      "name": "Flare Pistol",
+      "slug": "flare-pistol"
+    },
+    {
+      "name": "Nagant M1895",
+      "slug": "nagant-m1895"
+    },
+    {
+      "name": "Nagant M1895 Deadeye",
+      "slug": "nagant-m1895-deadeye"
+    },
+    {
+      "name": "Nagant M1895 Precision",
+      "slug": "nagant-m1895-precision"
+    },
+    {
+      "name": "Nagant M1895 Silencer",
+      "slug": "nagant-m1895-silencer"
+    },
+    {
+      "name": "New Army",
+      "slug": "new-army"
+    },
+    {
+      "name": "New Army Swift",
+      "slug": "new-army-swift"
+    },
+    {
+      "name": "Pax",
+      "slug": "pax"
+    },
+    {
+      "name": "Pax Claw",
+      "slug": "pax-claw"
+    },
+    {
+      "name": "Pax Trueshot",
+      "slug": "pax-trueshot"
+    },
+    {
+      "name": "Scottfield",
+      "slug": "scottfield"
+    },
+    {
+      "name": "Scottfield Brawler",
+      "slug": "scottfield-brawler"
+    },
+    {
+      "name": "Scottfield Precision",
+      "slug": "scottfield-precision"
+    },
+    {
+      "name": "Scottfield Spitfire",
+      "slug": "scottfield-spitfire"
+    },
+    {
+      "name": "Scottfield Swift",
+      "slug": "scottfield-swift"
+    },
+    {
+      "name": "Uppercut",
+      "slug": "uppercut"
+    },
+    {
+      "name": "Uppercut Deadeye",
+      "slug": "uppercut-deadeye"
+    },
+    {
+      "name": "Uppercut Precision",
+      "slug": "uppercut-precision"
+    },
+    {
+      "name": "Bomb Lance",
+      "slug": "bomb-lance"
+    },
+    {
+      "name": "Bomb Launcher",
+      "slug": "bomb-launcher"
+    },
+    {
+      "name": "Chu Ko Nu",
+      "slug": "chu-ko-nu"
+    },
+    {
+      "name": "Crossbow",
+      "slug": "crossbow"
+    },
+    {
+      "name": "Crossbow Deadeye",
+      "slug": "crossbow-deadeye"
+    },
+    {
+      "name": "Hand Crossbow",
+      "slug": "hand-crossbow"
+    },
+    {
+      "name": "Hunting Bow",
+      "slug": "hunting-bow"
+    },
+    {
+      "name": "Shredder",
+      "slug": "shredder"
+    },
+    {
+      "name": "Throwing Axes",
+      "slug": "throwing-axes"
+    },
+    {
+      "name": "Throwing Knives",
+      "slug": "throwing-knives"
+    },
+    {
+      "name": "Throwing Spear",
+      "slug": "throwing-spear"
+    },
+    {
+      "name": "Baseball Bat",
+      "slug": "baseball-bat"
+    },
+    {
+      "name": "Cavalry Saber",
+      "slug": "cavalry-saber"
+    },
+    {
+      "name": "Combat Axe",
+      "slug": "combat-axe"
+    },
+    {
+      "name": "Dusters",
+      "slug": "dusters"
+    },
+    {
+      "name": "Heavy Knife",
+      "slug": "heavy-knife"
+    },
+    {
+      "name": "Katana",
+      "slug": "katana"
+    },
+    {
+      "name": "Knife",
+      "slug": "knife"
+    },
+    {
+      "name": "Machete",
+      "slug": "machete"
+    },
+    {
+      "name": "Railroad Hammer",
+      "slug": "railroad-hammer"
+    },
+    {
+      "name": "Knuckle Knife",
+      "slug": "knuckle-knife"
+    }
+  ],
+  "changed": [],
+  "checked": 161,
+  "http": {
+    "changed": 164,
+    "downloaded": 164,
+    "not_modified": 0,
+    "requests": 164
+  },
+  "patch": "2.9.1.35",
+  "removed": [],
+  "run_at": "2026-11-30T23:13:12Z",
+  "source": "primary"
+}
