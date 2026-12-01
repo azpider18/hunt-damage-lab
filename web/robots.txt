@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://azpider18.github.io/hunt-damage-lab/sitemap.xml
