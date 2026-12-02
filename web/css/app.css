@@ -163,7 +163,7 @@ table.grid th .arrow { display: inline-block; min-width: 12px; text-align: cente
 /* the special ammo dropdown is the same height as the chip groups next to it */
 .fctl > select.input { height: 34px; padding: 0 10px; font: 600 12px var(--font); letter-spacing: .08em; cursor: pointer; }
 /* fixed width: the dropdown's options change with the other filters, and an auto width would resize the whole row */
-#special-ammo { width: clamp(120px, 12vw, 170px); max-width: 100%; text-overflow: ellipsis; }
+#special-ammo { width: clamp(110px, 11vw, 170px); max-width: 100%; text-overflow: ellipsis; }
 #clear-special { width: 34px; height: 34px; flex: none; }
 /* Special ammo and Silent stay together on one line, Silent right after the dropdown */
 .special-silent { display: flex; flex-wrap: nowrap; align-items: flex-start; gap: 14px; min-width: 0; max-width: 100%; }
@@ -375,7 +375,9 @@ table.grid.mini td.mods { white-space: normal; color: var(--text-mute); font: 11
 .filter-grid { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 10px 24px; align-items: center; margin-bottom: 12px; }
 .filter-grid > * { min-width: 0; }
 .filter-grid .chips, .filter-grid .fgroup > .fctl { flex-wrap: nowrap; }
-.filter-grid .special-silent { justify-self: end; }
+/* Special ammo starts at the left of its cell, Silent sits flush with the right edge */
+.filter-grid .special-silent { justify-self: stretch; justify-content: space-between; }
+.filter-grid .special-silent > .fgroup:last-child { flex: none; }
 .filter-grid .search, .filter-grid .search .input { width: 100%; }
 .filters-sticky .hint-row { justify-content: flex-end; }
 @media (max-width: 860px) { .filter-grid { grid-template-columns: minmax(0, 1fr); } }
