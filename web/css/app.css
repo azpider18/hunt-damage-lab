@@ -165,6 +165,8 @@ table.grid th .arrow { display: inline-block; min-width: 12px; text-align: cente
 /* fixed width: the dropdown's options change with the other filters, and an auto width would resize the whole row */
 #special-ammo { width: 170px; max-width: 100%; text-overflow: ellipsis; }
 #clear-special { width: 34px; height: 34px; flex: none; }
+/* Special ammo and Silent stay together on one line, Silent right after the dropdown */
+.special-silent { display: flex; flex-wrap: nowrap; align-items: flex-start; gap: 14px; min-width: 0; max-width: 100%; }
 .check { display: inline-flex; align-items: center; gap: 6px; height: 34px; padding: 0 12px; border: 1px solid var(--line-2); border-radius: var(--radius); cursor: pointer; color: var(--text-mute);
          font: 600 12px var(--font); letter-spacing: .08em; text-transform: uppercase; user-select: none; }
 .check:hover { color: var(--text); }
