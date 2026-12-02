@@ -93,7 +93,7 @@ main { padding: 18px 20px 8px; max-width: 1400px; margin: 0 auto; }
 .chips, .seg { display: flex; flex-wrap: wrap; gap: 4px; }
 .chip, .seg button {
   background: transparent; color: var(--text-mute); border: 1px solid var(--line-2); border-radius: var(--radius);
-  padding: 6px 12px; font: 600 11px var(--font); letter-spacing: .08em; text-transform: uppercase; cursor: pointer;
+  padding: 8px 15px; font: 600 12px var(--font); letter-spacing: .08em; text-transform: uppercase; cursor: pointer;
   clip-path: polygon(6px 0, 100% 0, calc(100% - 6px) 100%, 0 100%);
   transition: color .18s, background .18s, border-color .18s;
 }
@@ -161,12 +161,12 @@ table.grid th .arrow { display: inline-block; min-width: 12px; text-align: cente
 .ammo-tag { font: 600 10px var(--mono); letter-spacing: .04em; color: var(--text-mute); border: 1px solid var(--line-2); padding: 1px 6px; white-space: nowrap; }
 .ammo-tag.special { color: var(--neon); border-color: var(--neon); }
 /* the special ammo dropdown is the same height as the chip groups next to it */
-.fctl > select.input { height: 28px; padding: 0 8px; font: 600 11px var(--font); letter-spacing: .08em; cursor: pointer; }
+.fctl > select.input { height: 34px; padding: 0 10px; font: 600 12px var(--font); letter-spacing: .08em; cursor: pointer; }
 /* fixed width: the dropdown's options change with the other filters, and an auto width would resize the whole row */
 #special-ammo { width: 170px; max-width: 100%; text-overflow: ellipsis; }
-#clear-special { width: 28px; height: 28px; flex: none; }
-.check { display: inline-flex; align-items: center; gap: 6px; height: 28px; cursor: pointer; color: var(--text-mute);
-         font: 600 11px var(--font); letter-spacing: .08em; text-transform: uppercase; user-select: none; }
+#clear-special { width: 34px; height: 34px; flex: none; }
+.check { display: inline-flex; align-items: center; gap: 6px; height: 34px; padding: 0 12px; border: 1px solid var(--line-2); border-radius: var(--radius); cursor: pointer; color: var(--text-mute);
+         font: 600 12px var(--font); letter-spacing: .08em; text-transform: uppercase; user-select: none; }
 .check:hover { color: var(--text); }
 .check input { accent-color: var(--neon); margin: 0; width: 14px; height: 14px; }
 .check .n { opacity: .7; }
@@ -512,7 +512,7 @@ table.stats-cmp .slow { color: var(--down); }
 
 /* filter groups: label + controls; a group wraps as a unit and its chips wrap next to the label */
 .fgroup { display: flex; align-items: flex-start; gap: 10px; flex: 0 1 auto; min-width: 0; max-width: 100%; }
-.fgroup > .label { flex: 0 0 46px; line-height: 28px; }
+.fgroup > .label { flex: 0 0 46px; line-height: 34px; }
 .fgroup > .fctl { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; min-width: 0; flex: 1 1 auto; }
 .fctl > .chips, .fctl > .seg { min-width: 0; max-width: 100%; }
 .rng-box { display: flex; align-items: center; gap: 10px; }
@@ -520,7 +520,7 @@ table.stats-cmp .slow { color: var(--down); }
 /* phones: every filter row is one line that scrolls sideways, so the sticky bars stay short */
 @media (max-width: 560px) {
   .fgroup { flex-basis: 100%; gap: 8px; }
-  .fgroup > .label { flex: 0 0 44px; line-height: 30px; font-size: 9.5px; }
+  .fgroup > .label { flex: 0 0 44px; line-height: 34px; font-size: 9.5px; }
   .fgroup > .fctl { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; padding-bottom: 2px; }
   .fgroup > .fctl::-webkit-scrollbar { display: none; }
   .fctl > .chips, .fctl > .seg { flex-wrap: nowrap; max-width: none; flex: none; }
