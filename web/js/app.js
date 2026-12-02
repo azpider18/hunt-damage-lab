@@ -4,14 +4,15 @@ import { makeScorer, modelFor, samplesFor, presetOf, isFull, BANDS, BAND_IDS, FU
 import { renderIndexPanel, renderStatsTable } from './compare-panels.js';
 
 const SECTIONS = [['all', 'All'], ['rifle', 'Rifles'], ['pistol', 'Pistols'], ['shotgun', 'Shotguns'],
-  ['special', 'Specials'], ['melee', 'Melee'], ['world', 'World']];
-const SECTION_LABEL = { rifle: 'Rifle', pistol: 'Pistol', shotgun: 'Shotgun', special: 'Special', melee: 'Melee' };
+  ['special', 'Specials'], ['melee', 'Melee'], ['thrown', 'Thrown'], ['world', 'World']];
+const SECTION_LABEL = { rifle: 'Rifle', pistol: 'Pistol', shotgun: 'Shotgun', special: 'Special', melee: 'Melee', thrown: 'Thrown' };
 // Ammo categories: everything that is not a standard cartridge or buckshot (derringer, bolts, arrows, nitro...) is "Special"
 const AMMO_CATS = [['all', 'All'], ['compact', 'Compact'], ['medium', 'Medium'], ['long', 'Long'],
   ['special-long', 'Special Long'], ['buckshot', 'Buckshot'], ['special', 'Special'], ['thrown', 'Thrown']];
 const AMMO_CAT_OF = { compact: 'compact', medium: 'medium', long: 'long', 'special-long': 'special-long',
   shotgun: 'buckshot', special: 'special', derringer: 'special' };
 const AMMO_CAT_LABEL = Object.fromEntries(AMMO_CATS);
+const AMMO_FILTERS = AMMO_CATS.filter(([id]) => id !== 'thrown'); // thrown weapons are a Type now; the ammo chips leave them out
 // Special ammo (FMJ, High Velocity, Dumdum...): any ammo option of a weapon that is not its standard cartridge
 const specialKey = (name) => name.replace(/ Ammo$/, '').toLowerCase().replace(/\s+/g, '-'); // "High Velocity Ammo" -> "high-velocity"
 const specialLabel = (name) => name.replace(/ Ammo$/, '');
@@ -237,7 +238,7 @@ function readHash() {
   S.view = path === 'compare' ? 'compare' : 'weapons';
   if (S.view === 'weapons') {
     S.section = SECTIONS.some(([id]) => id === p.get('s')) ? p.get('s') : 'all';
-    S.ammo = AMMO_CATS.some(([id]) => id === p.get('a')) ? p.get('a') : 'all';
+    S.ammo = AMMO_FILTERS.some(([id]) => id === p.get('a')) ? p.get('a') : 'all';
     S.special = D?.specials.some((s) => s.key === p.get('sa')) ? p.get('sa') : 'all';
     S.silent = p.get('st') === '1';
     S.slots = SLOT_OPTS.some(([id]) => id === p.get('sl')) ? p.get('sl') : 'all';
@@ -340,7 +341,9 @@ function renderTabs() {
 
 /* ---------- render: WEAPONS ---------- */
 let lastFilterSig = '';
-const inSection = (w, id) => (id === 'all' ? !w.world : id === 'world' ? w.world : !w.world && w.section === id);
+// thrown weapons are their own Type (they sit in the data's special section, so the other types leave them out)
+const inSection = (w, id) => (id === 'all' ? !w.world : id === 'world' ? w.world
+  : id === 'thrown' ? !w.world && ammoCat(w) === 'thrown' : !w.world && w.section === id && ammoCat(w) !== 'thrown');
 const inAmmo = (w, id) => id === 'all' || ammoCat(w) === id;
 const inSlots = (w, id) => id === 'all' || (id === 'tool' ? isTool(w) : String(w.slots) === id);
 const inSpecial = (w, key) => key === 'all' || !!w.ammoOptions?.some((a) => specialKey(a.name) === key);
@@ -404,7 +407,7 @@ function reserveCountWidths() {
 function renderWeapons() {
   // each chip count applies the other active filters
   $('#section-chips').innerHTML = chips(SECTIONS, S.section, 'section', (id) => countFor({ ...S, section: id }));
-  $('#ammo-chips').innerHTML = chips(AMMO_CATS, S.ammo, 'ammo', (id) => countFor({ ...S, ammo: id }));
+  $('#ammo-chips').innerHTML = chips(AMMO_FILTERS, S.ammo, 'ammo', (id) => countFor({ ...S, ammo: id }));
   // slot chips use the same display as the Slots column: five boxes, or the Tool tag
   const slotLabel = (id) => (id === 'all' ? 'All' : id === 'tool' ? '<span class="tool-tag">Tool</span>' : slotsBoxes(Number(id)));
   $('#slot-chips').innerHTML = chips(SLOT_OPTS.map(([id]) => [id, slotLabel(id)]), S.slots, 'slots', (id) => countFor({ ...S, slots: id }));
