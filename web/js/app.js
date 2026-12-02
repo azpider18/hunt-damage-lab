@@ -17,6 +17,8 @@ const specialKey = (name) => name.replace(/ Ammo$/, '').toLowerCase().replace(/\
 const specialLabel = (name) => name.replace(/ Ammo$/, '');
 const SIL_OPTS = [['all', 'All'], ['yes', 'Silenced'], ['no', 'Not silenced']];
 const isSilenced = (w) => /\bsilencer\b/i.test(w.name); // the silenced variants are named "... Silencer"
+const SILENT_OPTS = [['all', 'All'], ['yes', 'Silent'], ['no', 'Not silent']];
+const isSilent = (w) => w.weaponType === 'Bow'; // bows are silent by nature
 const SLOT_OPTS = [['all', 'All'], ...[1, 2, 3, 4, 5].map((n) => [String(n), String(n)]), ['tool', 'Tool']];
 const isTool = (w) => !w.world && w.slots == null; // tools (derringers, knives, throwables...) take a tool slot
 const ammoCat = (w) => (w.actionType === 'throw' || w.throwable ? 'thrown' : w.ammo ? AMMO_CAT_OF[w.ammo] || 'special' : null); // thrown weapons have no ammo
@@ -41,7 +43,7 @@ const thumb = (w, cls = 'thumb') => (w.img
 // sort: ordered levels — the first is the primary sort, the next ones break its ties
 const DEFAULT_SORT = [{ key: 'name', dir: 1 }];
 const defaultDir = (k) => (k === 'name' || k === 'ammo' ? 1 : -1);
-const S = { view: 'weapons', q: '', section: 'all', ammo: 'all', special: 'all', silenced: 'all', slots: 'all', sort: [...DEFAULT_SORT],
+const S = { view: 'weapons', q: '', section: 'all', ammo: 'all', special: 'all', silenced: 'all', silent: 'all', slots: 'all', sort: [...DEFAULT_SORT],
   sel: [], zone: 'torso_upper', rng: { ...FULL }, open: new Set(), cols: null };
 // engagement range of the compare tab: drives the index, the time-to-kill rows and the shots-to-kill distances
 // compare filters: engagement range (5–200 m, presets for the three reference ranges) and hit zone; they drive every chart and table
@@ -239,6 +241,7 @@ function readHash() {
     S.ammo = AMMO_CATS.some(([id]) => id === p.get('a')) ? p.get('a') : 'all';
     S.special = D?.specials.some((s) => s.key === p.get('sa')) ? p.get('sa') : 'all';
     S.silenced = SIL_OPTS.some(([id]) => id === p.get('sil')) ? p.get('sil') : 'all';
+    S.silent = SILENT_OPTS.some(([id]) => id === p.get('st')) ? p.get('st') : 'all';
     S.slots = SLOT_OPTS.some(([id]) => id === p.get('sl')) ? p.get('sl') : 'all';
     S.q = p.get('q') || '';
     const levels = (p.get('o') || '').split(',').filter((t) => COLS[t.replace(/^-/, '')])
@@ -263,6 +266,7 @@ function writeHash() {
     if (S.ammo !== 'all') p.set('a', S.ammo);
     if (S.special !== 'all') p.set('sa', S.special);
     if (S.silenced !== 'all') p.set('sil', S.silenced);
+    if (S.silent !== 'all') p.set('st', S.silent);
     if (S.slots !== 'all') p.set('sl', S.slots);
     if (S.q) p.set('q', S.q);
     const o = S.sort.map((l) => (l.dir < 0 ? '-' : '') + l.key).join(',');
@@ -345,7 +349,10 @@ const inSlots = (w, id) => id === 'all' || (id === 'tool' ? isTool(w) : String(w
 const inSpecial = (w, key) => key === 'all' || !!w.ammoOptions?.some((a) => specialKey(a.name) === key);
 const inSilenced = (w, id) => id === 'all' || isSilenced(w) === (id === 'yes');
 // every filter in one place; `over` swaps one of them (used for the chip counts)
-const passes = (w, f = S) => inSection(w, f.section) && inAmmo(w, f.ammo) && inSlots(w, f.slots) && inSpecial(w, f.special) && inSilenced(w, f.silenced);
+const inSilent = (w, id) => id === 'all' || isSilent(w) === (id === 'yes');
+const passes = (w, f = S) => inSection(w, f.section) && inAmmo(w, f.ammo) && inSlots(w, f.slots) && inSpecial(w, f.special) && inSilenced(w, f.silenced) && inSilent(w, f.silent);
+const matchesQ = (w, q = S.q.trim().toLowerCase()) => !q || w.name.toLowerCase().includes(q) || (w.familyName || '').toLowerCase().includes(q);
+const countFor = (f) => D.list.filter((w) => passes(w, f) && matchesQ(w)).length; // every count applies all the other filters and the search
 /* Special ammo: the weapon as it shoots that ammo (card damage, falloff, velocity, drop, recoil, spread, one-shot).
    Stats come from the same rules as the ammo table in the expanded row. Weapons without that ammo stay as they are. */
 const SHIFT_KEYS = ['Muzzle Velocity', 'Drop Range', 'Recoil', 'Spread'];
@@ -367,9 +374,22 @@ function viewOf(w) {
   return a ? ammoView(w, a) : w;
 }
 function filtered() {
-  const q = S.q.trim().toLowerCase();
-  return D.list.filter((w) => passes(w) && (!q || w.name.toLowerCase().includes(q) || (w.familyName || '').toLowerCase().includes(q)))
-    .map(viewOf);
+  return D.list.filter((w) => passes(w) && matchesQ(w)).map(viewOf);
+}
+/** Special ammo choices under the other filters: only the ammo that some weapon left in the list has, with its count. */
+function renderSpecialOptions() {
+  const known = new Set(D.specials.map((s) => s.key)), avail = new Map();
+  for (const w of D.list) {
+    if (!passes(w, { ...S, special: 'all' }) || !matchesQ(w)) continue;
+    for (const k of new Set((w.ammoOptions || []).map((a) => specialKey(a.name)))) if (known.has(k)) avail.set(k, (avail.get(k) || 0) + 1);
+  }
+  const opts = D.specials.filter((s) => avail.has(s.key) || s.key === S.special)
+    .map((s) => `<option value="${esc(s.key)}">${esc(s.label)} (${avail.get(s.key) || 0})</option>`).join('');
+  const html = `<option value="all">Any special ammo</option>${opts}`;
+  const sel = $('#special-ammo');
+  if (sel.dataset.sig !== html) { sel.innerHTML = html; sel.dataset.sig = html; }
+  sel.value = S.special;
+  $('#clear-special').hidden = S.special === 'all';
 }
 function chips(items, current, attr, countFn) {
   return items.map(([id, label]) =>
@@ -377,11 +397,12 @@ function chips(items, current, attr, countFn) {
 }
 function renderWeapons() {
   // each chip count applies the other active filters
-  $('#section-chips').innerHTML = chips(SECTIONS, S.section, 'section', (id) => D.list.filter((w) => passes(w, { ...S, section: id })).length);
-  $('#ammo-chips').innerHTML = chips(AMMO_CATS, S.ammo, 'ammo', (id) => D.list.filter((w) => passes(w, { ...S, ammo: id })).length);
-  $('#slot-chips').innerHTML = chips(SLOT_OPTS, S.slots, 'slots', (id) => D.list.filter((w) => passes(w, { ...S, slots: id })).length);
-  $('#silenced-chips').innerHTML = chips(SIL_OPTS, S.silenced, 'silenced', (id) => D.list.filter((w) => passes(w, { ...S, silenced: id })).length);
-  $('#special-ammo').value = S.special;
+  $('#section-chips').innerHTML = chips(SECTIONS, S.section, 'section', (id) => countFor({ ...S, section: id }));
+  $('#ammo-chips').innerHTML = chips(AMMO_CATS, S.ammo, 'ammo', (id) => countFor({ ...S, ammo: id }));
+  $('#slot-chips').innerHTML = chips(SLOT_OPTS, S.slots, 'slots', (id) => countFor({ ...S, slots: id }));
+  $('#silenced-chips').innerHTML = chips(SIL_OPTS, S.silenced, 'silenced', (id) => countFor({ ...S, silenced: id }));
+  $('#silent-chips').innerHTML = chips(SILENT_OPTS, S.silent, 'silent', (id) => countFor({ ...S, silent: id }));
+  renderSpecialOptions();
   if ($('#q').value !== S.q) $('#q').value = S.q;
 
   // widths: the user's (or default); the name column absorbs spare room so the table always fits the panel.
@@ -430,7 +451,7 @@ function renderWeapons() {
     return a.name.localeCompare(b.name);
   });
   $('#reset-sort').hidden = S.sort.length === 1 && S.sort[0].key === DEFAULT_SORT[0].key && S.sort[0].dir === DEFAULT_SORT[0].dir;
-  const sig = `${S.section}|${S.ammo}|${S.special}|${S.silenced}|${S.slots}|${S.q}|${S.sort.map((l) => l.key + l.dir).join(',')}`;
+  const sig = `${S.section}|${S.ammo}|${S.special}|${S.silenced}|${S.silent}|${S.slots}|${S.q}|${S.sort.map((l) => l.key + l.dir).join(',')}`;
   const animate = sig !== lastFilterSig; lastFilterSig = sig;
   const selMap = new Map(S.sel.map((x) => [x.key, x]));
   const n = cols.length + 1;
@@ -699,10 +720,10 @@ function bind() {
   document.querySelectorAll('.go-compare').forEach((a) => a.addEventListener('click', (e) => { if (!S.sel.length) e.preventDefault(); }));
   $('#section-chips').addEventListener('click', (e) => { const b = e.target.closest('[data-section]'); if (b) { S.section = S.section === b.dataset.section ? 'all' : b.dataset.section; update(); } });
   $('#ammo-chips').addEventListener('click', (e) => { const b = e.target.closest('[data-ammo]'); if (b) { S.ammo = S.ammo === b.dataset.ammo ? 'all' : b.dataset.ammo; update(); } });
-  $('#special-ammo').innerHTML = '<option value="all">Any special ammo</option>'
-    + D.specials.map((s) => `<option value="${esc(s.key)}">${esc(s.label)} (${s.count})</option>`).join('');
   $('#special-ammo').addEventListener('change', (e) => { S.special = e.target.value; update(); });
+  $('#clear-special').addEventListener('click', () => { S.special = 'all'; update(); });
   $('#silenced-chips').addEventListener('click', (e) => { const b = e.target.closest('[data-silenced]'); if (b) { S.silenced = S.silenced === b.dataset.silenced ? 'all' : b.dataset.silenced; update(); } });
+  $('#silent-chips').addEventListener('click', (e) => { const b = e.target.closest('[data-silent]'); if (b) { S.silent = S.silent === b.dataset.silent ? 'all' : b.dataset.silent; update(); } });
   $('#slot-chips').addEventListener('click', (e) => { const b = e.target.closest('[data-slots]'); if (b) { S.slots = S.slots === b.dataset.slots ? 'all' : b.dataset.slots; update(); } });
   let t; $('#q').addEventListener('input', (e) => { clearTimeout(t); t = setTimeout(() => { S.q = e.target.value; update(); }, 120); });
   // header: sort on click; drag a header to reorder; drag the right edge to resize
@@ -885,7 +906,7 @@ function bind() {
   $('#rng-from').addEventListener('input', onRange);
   $('#rng-to').addEventListener('input', onRange);
   // weapons tab: clear the filters, keep the comparison
-  $('#clear-weapon-filters').addEventListener('click', () => { S.q = ''; S.section = 'all'; S.ammo = 'all'; S.special = 'all'; S.silenced = 'all'; S.slots = 'all'; update(); });
+  $('#clear-weapon-filters').addEventListener('click', () => { S.q = ''; S.section = 'all'; S.ammo = 'all'; S.special = 'all'; S.silenced = 'all'; S.silent = 'all'; S.slots = 'all'; update(); });
   $('#view-compare').addEventListener('change', (e) => {
     const sel = e.target.closest('select[data-ammo]');
     if (sel) { const s = S.sel.find((x) => x.key === sel.dataset.ammo); s.ammo = sel.value || null; update(); }

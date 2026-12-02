@@ -161,6 +161,7 @@ table.grid th .arrow { display: inline-block; min-width: 12px; text-align: cente
 .ammo-tag.special { color: var(--neon); border-color: var(--neon); }
 /* the special ammo dropdown is the same height as the chip groups next to it */
 .fctl > select.input { height: 28px; padding: 0 8px; font: 600 11px var(--font); letter-spacing: .08em; cursor: pointer; }
+#clear-special { width: 28px; height: 28px; flex: none; }
 .dash { color: var(--line-2); }
 
 /* compare: selected weapons */
