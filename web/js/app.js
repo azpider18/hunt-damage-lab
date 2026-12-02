@@ -15,10 +15,9 @@ const AMMO_CAT_LABEL = Object.fromEntries(AMMO_CATS);
 // Special ammo (FMJ, High Velocity, Dumdum...): any ammo option of a weapon that is not its standard cartridge
 const specialKey = (name) => name.replace(/ Ammo$/, '').toLowerCase().replace(/\s+/g, '-'); // "High Velocity Ammo" -> "high-velocity"
 const specialLabel = (name) => name.replace(/ Ammo$/, '');
-const SIL_OPTS = [['all', 'All'], ['yes', 'Silenced'], ['no', 'Not silenced']];
 const isSilenced = (w) => /\bsilencer\b/i.test(w.name); // the silenced variants are named "... Silencer"
-const SILENT_OPTS = [['all', 'All'], ['yes', 'Silent'], ['no', 'Not silent']];
 const isSilent = (w) => w.weaponType === 'Bow'; // bows are silent by nature
+const isQuiet = (w) => isSilenced(w) || isSilent(w); // the Silent filter: silenced weapons and bows
 const SLOT_OPTS = [['all', 'All'], ...[1, 2, 3, 4, 5].map((n) => [String(n), String(n)]), ['tool', 'Tool']];
 const isTool = (w) => !w.world && w.slots == null; // tools (derringers, knives, throwables...) take a tool slot
 const ammoCat = (w) => (w.actionType === 'throw' || w.throwable ? 'thrown' : w.ammo ? AMMO_CAT_OF[w.ammo] || 'special' : null); // thrown weapons have no ammo
@@ -43,7 +42,7 @@ const thumb = (w, cls = 'thumb') => (w.img
 // sort: ordered levels — the first is the primary sort, the next ones break its ties
 const DEFAULT_SORT = [{ key: 'name', dir: 1 }];
 const defaultDir = (k) => (k === 'name' || k === 'ammo' ? 1 : -1);
-const S = { view: 'weapons', q: '', section: 'all', ammo: 'all', special: 'all', silenced: 'all', silent: 'all', slots: 'all', sort: [...DEFAULT_SORT],
+const S = { view: 'weapons', q: '', section: 'all', ammo: 'all', special: 'all', silent: false, slots: 'all', sort: [...DEFAULT_SORT],
   sel: [], zone: 'torso_upper', rng: { ...FULL }, open: new Set(), cols: null };
 // engagement range of the compare tab: drives the index, the time-to-kill rows and the shots-to-kill distances
 // compare filters: engagement range (5–200 m, presets for the three reference ranges) and hit zone; they drive every chart and table
@@ -240,8 +239,7 @@ function readHash() {
     S.section = SECTIONS.some(([id]) => id === p.get('s')) ? p.get('s') : 'all';
     S.ammo = AMMO_CATS.some(([id]) => id === p.get('a')) ? p.get('a') : 'all';
     S.special = D?.specials.some((s) => s.key === p.get('sa')) ? p.get('sa') : 'all';
-    S.silenced = SIL_OPTS.some(([id]) => id === p.get('sil')) ? p.get('sil') : 'all';
-    S.silent = SILENT_OPTS.some(([id]) => id === p.get('st')) ? p.get('st') : 'all';
+    S.silent = p.get('st') === '1';
     S.slots = SLOT_OPTS.some(([id]) => id === p.get('sl')) ? p.get('sl') : 'all';
     S.q = p.get('q') || '';
     const levels = (p.get('o') || '').split(',').filter((t) => COLS[t.replace(/^-/, '')])
@@ -265,8 +263,7 @@ function writeHash() {
     if (S.section !== 'all') p.set('s', S.section);
     if (S.ammo !== 'all') p.set('a', S.ammo);
     if (S.special !== 'all') p.set('sa', S.special);
-    if (S.silenced !== 'all') p.set('sil', S.silenced);
-    if (S.silent !== 'all') p.set('st', S.silent);
+    if (S.silent) p.set('st', '1');
     if (S.slots !== 'all') p.set('sl', S.slots);
     if (S.q) p.set('q', S.q);
     const o = S.sort.map((l) => (l.dir < 0 ? '-' : '') + l.key).join(',');
@@ -347,10 +344,8 @@ const inSection = (w, id) => (id === 'all' ? !w.world : id === 'world' ? w.world
 const inAmmo = (w, id) => id === 'all' || ammoCat(w) === id;
 const inSlots = (w, id) => id === 'all' || (id === 'tool' ? isTool(w) : String(w.slots) === id);
 const inSpecial = (w, key) => key === 'all' || !!w.ammoOptions?.some((a) => specialKey(a.name) === key);
-const inSilenced = (w, id) => id === 'all' || isSilenced(w) === (id === 'yes');
 // every filter in one place; `over` swaps one of them (used for the chip counts)
-const inSilent = (w, id) => id === 'all' || isSilent(w) === (id === 'yes');
-const passes = (w, f = S) => inSection(w, f.section) && inAmmo(w, f.ammo) && inSlots(w, f.slots) && inSpecial(w, f.special) && inSilenced(w, f.silenced) && inSilent(w, f.silent);
+const passes = (w, f = S) => inSection(w, f.section) && inAmmo(w, f.ammo) && inSlots(w, f.slots) && inSpecial(w, f.special) && (!f.silent || isQuiet(w));
 const matchesQ = (w, q = S.q.trim().toLowerCase()) => !q || w.name.toLowerCase().includes(q) || (w.familyName || '').toLowerCase().includes(q);
 const countFor = (f) => D.list.filter((w) => passes(w, f) && matchesQ(w)).length; // every count applies all the other filters and the search
 /* Special ammo: the weapon as it shoots that ammo (card damage, falloff, velocity, drop, recoil, spread, one-shot).
@@ -399,9 +394,11 @@ function renderWeapons() {
   // each chip count applies the other active filters
   $('#section-chips').innerHTML = chips(SECTIONS, S.section, 'section', (id) => countFor({ ...S, section: id }));
   $('#ammo-chips').innerHTML = chips(AMMO_CATS, S.ammo, 'ammo', (id) => countFor({ ...S, ammo: id }));
-  $('#slot-chips').innerHTML = chips(SLOT_OPTS, S.slots, 'slots', (id) => countFor({ ...S, slots: id }));
-  $('#silenced-chips').innerHTML = chips(SIL_OPTS, S.silenced, 'silenced', (id) => countFor({ ...S, silenced: id }));
-  $('#silent-chips').innerHTML = chips(SILENT_OPTS, S.silent, 'silent', (id) => countFor({ ...S, silent: id }));
+  // slot chips use the same display as the Slots column: five boxes, or the Tool tag
+  const slotLabel = (id) => (id === 'all' ? 'All' : id === 'tool' ? '<span class="tool-tag">Tool</span>' : slotsBoxes(Number(id)));
+  $('#slot-chips').innerHTML = chips(SLOT_OPTS.map(([id]) => [id, slotLabel(id)]), S.slots, 'slots', (id) => countFor({ ...S, slots: id }));
+  $('#silent-toggle').checked = S.silent;
+  $('#silent-count').textContent = countFor({ ...S, silent: true });
   renderSpecialOptions();
   if ($('#q').value !== S.q) $('#q').value = S.q;
 
@@ -451,7 +448,7 @@ function renderWeapons() {
     return a.name.localeCompare(b.name);
   });
   $('#reset-sort').hidden = S.sort.length === 1 && S.sort[0].key === DEFAULT_SORT[0].key && S.sort[0].dir === DEFAULT_SORT[0].dir;
-  const sig = `${S.section}|${S.ammo}|${S.special}|${S.silenced}|${S.silent}|${S.slots}|${S.q}|${S.sort.map((l) => l.key + l.dir).join(',')}`;
+  const sig = `${S.section}|${S.ammo}|${S.special}|${S.silent}|${S.slots}|${S.q}|${S.sort.map((l) => l.key + l.dir).join(',')}`;
   const animate = sig !== lastFilterSig; lastFilterSig = sig;
   const selMap = new Map(S.sel.map((x) => [x.key, x]));
   const n = cols.length + 1;
@@ -722,8 +719,7 @@ function bind() {
   $('#ammo-chips').addEventListener('click', (e) => { const b = e.target.closest('[data-ammo]'); if (b) { S.ammo = S.ammo === b.dataset.ammo ? 'all' : b.dataset.ammo; update(); } });
   $('#special-ammo').addEventListener('change', (e) => { S.special = e.target.value; update(); });
   $('#clear-special').addEventListener('click', () => { S.special = 'all'; update(); });
-  $('#silenced-chips').addEventListener('click', (e) => { const b = e.target.closest('[data-silenced]'); if (b) { S.silenced = S.silenced === b.dataset.silenced ? 'all' : b.dataset.silenced; update(); } });
-  $('#silent-chips').addEventListener('click', (e) => { const b = e.target.closest('[data-silent]'); if (b) { S.silent = S.silent === b.dataset.silent ? 'all' : b.dataset.silent; update(); } });
+  $('#silent-toggle').addEventListener('change', (e) => { S.silent = e.target.checked; update(); });
   $('#slot-chips').addEventListener('click', (e) => { const b = e.target.closest('[data-slots]'); if (b) { S.slots = S.slots === b.dataset.slots ? 'all' : b.dataset.slots; update(); } });
   let t; $('#q').addEventListener('input', (e) => { clearTimeout(t); t = setTimeout(() => { S.q = e.target.value; update(); }, 120); });
   // header: sort on click; drag a header to reorder; drag the right edge to resize
@@ -906,7 +902,7 @@ function bind() {
   $('#rng-from').addEventListener('input', onRange);
   $('#rng-to').addEventListener('input', onRange);
   // weapons tab: clear the filters, keep the comparison
-  $('#clear-weapon-filters').addEventListener('click', () => { S.q = ''; S.section = 'all'; S.ammo = 'all'; S.special = 'all'; S.silenced = 'all'; S.silent = 'all'; S.slots = 'all'; update(); });
+  $('#clear-weapon-filters').addEventListener('click', () => { S.q = ''; S.section = 'all'; S.ammo = 'all'; S.special = 'all'; S.silent = false; S.slots = 'all'; update(); });
   $('#view-compare').addEventListener('change', (e) => {
     const sel = e.target.closest('select[data-ammo]');
     if (sel) { const s = S.sel.find((x) => x.key === sel.dataset.ammo); s.ammo = sel.value || null; update(); }
