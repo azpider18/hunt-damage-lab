@@ -40,10 +40,10 @@ const thumb = (w, cls = 'thumb') => (w.img
   ? `<img class="${cls}" src="${esc(w.img)}" alt="" loading="lazy" decoding="async" width="96" height="24">`
   : `<span class="${cls} none" aria-hidden="true"></span>`);
 
-// sort: ordered levels — the first is the primary sort, the next ones break its ties
-const DEFAULT_SORT = [{ key: 'name', dir: 1 }];
-const defaultDir = (k) => (k === 'name' || k === 'ammo' ? 1 : -1);
-const S = { view: 'weapons', q: '', section: 'all', ammo: 'all', special: 'all', silent: false, slots: 'all', sort: [...DEFAULT_SORT],
+// sort: ordered levels — the first is the primary sort, the next ones break its ties.
+// No levels = alphabetical by weapon name (the name is not a sort level itself, it is the final tie-break).
+const defaultDir = (k) => (k === 'ammo' ? 1 : -1);
+const S = { view: 'weapons', q: '', section: 'all', ammo: 'all', special: 'all', silent: false, slots: 'all', sort: [],
   sel: [], zone: 'torso_upper', rng: { ...FULL }, open: new Set(), cols: null };
 // engagement range of the compare tab: drives the index, the time-to-kill rows and the shots-to-kill distances
 // compare filters: engagement range (5–200 m, presets for the three reference ranges) and hit zone; they drive every chart and table
@@ -243,9 +243,9 @@ function readHash() {
     S.silent = p.get('st') === '1';
     S.slots = SLOT_OPTS.some(([id]) => id === p.get('sl')) ? p.get('sl') : 'all';
     S.q = p.get('q') || '';
-    const levels = (p.get('o') || '').split(',').filter((t) => COLS[t.replace(/^-/, '')])
+    const levels = (p.get('o') || '').split(',').filter((t) => t.replace(/^-/, '') !== 'name' && COLS[t.replace(/^-/, '')])
       .map((t) => ({ key: t.replace(/^-/, ''), dir: t.startsWith('-') ? -1 : 1 }));
-    S.sort = levels.length ? levels.filter((l, i) => levels.findIndex((x) => x.key === l.key) === i) : [...DEFAULT_SORT];
+    S.sort = levels.filter((l, i) => levels.findIndex((x) => x.key === l.key) === i);
   }
   if (p.has('w')) {
     S.sel = p.get('w').split(',').filter(Boolean).slice(0, MAX_SEL).map((t, i) => {
@@ -268,7 +268,7 @@ function writeHash() {
     if (S.slots !== 'all') p.set('sl', S.slots);
     if (S.q) p.set('q', S.q);
     const o = S.sort.map((l) => (l.dir < 0 ? '-' : '') + l.key).join(',');
-    if (o !== '-damage') p.set('o', o);
+    if (o) p.set('o', o);
   }
   if (S.sel.length) p.set('w', S.sel.map((s) => s.key + (s.ammo ? '~' + s.ammo : '')).join(','));
   if (S.view === 'compare') { if (S.zone !== 'torso_upper') p.set('z', S.zone); if (!isFull(S.rng)) p.set('r', `${S.rng.from}-${S.rng.to}`); }
@@ -462,7 +462,7 @@ function renderWeapons() {
     }
     return a.name.localeCompare(b.name);
   });
-  $('#reset-sort').hidden = S.sort.length === 1 && S.sort[0].key === DEFAULT_SORT[0].key && S.sort[0].dir === DEFAULT_SORT[0].dir;
+  $('#reset-sort').hidden = !S.sort.length;
   const sig = `${S.section}|${S.ammo}|${S.special}|${S.silent}|${S.slots}|${S.q}|${S.sort.map((l) => l.key + l.dir).join(',')}`;
   const animate = sig !== lastFilterSig; lastFilterSig = sig;
   const selMap = new Map(S.sel.map((x) => [x.key, x]));
@@ -742,12 +742,13 @@ function bind() {
   $('#weapons-head').addEventListener('click', (e) => {
     const th = e.target.closest('th[data-col]');
     if (!th || justResized || e.target.closest('.resizer')) return;
+    const k = th.dataset.col;
+    if (k === 'name') return; // the weapon name is not a sort column: the list stays alphabetical
     // click: adds the column as the next sort level; again: flips it; a third time: removes it
-    const k = th.dataset.col, i = S.sort.findIndex((l) => l.key === k);
+    const i = S.sort.findIndex((l) => l.key === k);
     if (i < 0) S.sort = [...S.sort, { key: k, dir: defaultDir(k) }];
     else if (S.sort[i].dir === defaultDir(k)) S.sort = S.sort.map((l, j) => (j === i ? { ...l, dir: -l.dir } : l));
     else S.sort = S.sort.filter((_, j) => j !== i);
-    if (!S.sort.length) S.sort = [...DEFAULT_SORT];
     update();
   });
   let dragCol = null;
@@ -864,7 +865,7 @@ function bind() {
     const hit = e.target.closest?.('svg.curve .hit'); if (!hit) return;
     hit.ownerSVGElement.querySelector('.hov').setAttribute('visibility', 'hidden'); tt.hidden = true;
   });
-  $('#reset-sort').addEventListener('click', () => { S.sort = [...DEFAULT_SORT]; update(); });
+  $('#reset-sort').addEventListener('click', () => { S.sort = []; update(); });
   $('#reset-cols').addEventListener('click', () => { S.cols = { order: [...DEFAULT_ORDER], widths: {} }; saveCols(); update(); });
   // rows: the + button toggles the comparison; any other click expands / collapses the row
   $('#weapons-body').addEventListener('click', (e) => {
