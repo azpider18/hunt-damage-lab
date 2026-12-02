@@ -384,7 +384,7 @@ function renderSpecialOptions() {
   const sel = $('#special-ammo');
   if (sel.dataset.sig !== html) { sel.innerHTML = html; sel.dataset.sig = html; }
   sel.value = S.special;
-  $('#clear-special').hidden = S.special === 'all';
+  $('#clear-special').style.visibility = S.special === 'all' ? 'hidden' : 'visible'; // hidden, not display:none: keeps its space in the row
 }
 function chips(items, current, attr, countFn) {
   return items.map(([id, label]) =>

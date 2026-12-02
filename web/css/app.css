@@ -100,7 +100,8 @@ main { padding: 18px 20px 8px; max-width: 1400px; margin: 0 auto; }
 .chip:hover, .seg button:hover { color: var(--text); background: var(--surface-2); }
 .chip[aria-pressed="true"], .seg button[aria-pressed="true"] { color: #001018; background: var(--neon); border-color: var(--neon); }
 [data-theme="light"] .chip[aria-pressed="true"], [data-theme="light"] .seg button[aria-pressed="true"] { color: #fff; }
-.chip .n { font-family: var(--mono); opacity: .7; margin-left: 4px; }
+/* counts get a fixed width so a chip never changes size when its number goes 9 -> 10 -> 100 (that reflow moved the other filters) */
+.chip .n, .check .n { display: inline-block; min-width: 3ch; text-align: center; font-family: var(--mono); font-variant-numeric: tabular-nums; opacity: .7; margin-left: 4px; }
 
 /* panels */
 .panel { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); margin-bottom: 14px; }
@@ -161,6 +162,8 @@ table.grid th .arrow { display: inline-block; min-width: 12px; text-align: cente
 .ammo-tag.special { color: var(--neon); border-color: var(--neon); }
 /* the special ammo dropdown is the same height as the chip groups next to it */
 .fctl > select.input { height: 28px; padding: 0 8px; font: 600 11px var(--font); letter-spacing: .08em; cursor: pointer; }
+/* fixed width: the dropdown's options change with the other filters, and an auto width would resize the whole row */
+#special-ammo { width: 170px; max-width: 100%; text-overflow: ellipsis; }
 #clear-special { width: 28px; height: 28px; flex: none; }
 .check { display: inline-flex; align-items: center; gap: 6px; height: 28px; cursor: pointer; color: var(--text-mute);
          font: 600 11px var(--font); letter-spacing: .08em; text-transform: uppercase; user-select: none; }
