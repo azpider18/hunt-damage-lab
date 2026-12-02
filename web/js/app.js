@@ -390,6 +390,17 @@ function chips(items, current, attr, countFn) {
   return items.map(([id, label]) =>
     `<button class="chip" type="button" data-${attr}="${id}" aria-pressed="${current === id}">${label}<span class="n">${countFn(id)}</span></button>`).join('');
 }
+/** Each filter count gets the width it would have with 999 in it, so the boxes never resize when the number changes. */
+function reserveCountWidths() {
+  for (const el of document.querySelectorAll('#filters .chip .n, #filters #silent-count')) {
+    el.style.minWidth = '';
+    const shown = el.textContent;
+    el.textContent = '999';
+    const w = el.getBoundingClientRect().width;
+    el.textContent = shown;
+    if (w) el.style.minWidth = `${Math.ceil(w)}px`;
+  }
+}
 function renderWeapons() {
   // each chip count applies the other active filters
   $('#section-chips').innerHTML = chips(SECTIONS, S.section, 'section', (id) => countFor({ ...S, section: id }));
@@ -400,6 +411,7 @@ function renderWeapons() {
   $('#silent-toggle').checked = S.silent;
   $('#silent-count').textContent = countFor({ ...S, silent: true });
   renderSpecialOptions();
+  reserveCountWidths();
   if ($('#q').value !== S.q) $('#q').value = S.q;
 
   // widths: the user's (or default); the name column absorbs spare room so the table always fits the panel.
