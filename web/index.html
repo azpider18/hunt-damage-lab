@@ -34,7 +34,7 @@
   <!-- live data source (base URL of the gist raw files); filled in by the deploy workflow, empty = bundled data/ -->
   <meta name="hdl-data" content="">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpolygon points='50,4 94,27 94,73 50,96 6,73 6,27' fill='none' stroke='%2300e5ff' stroke-width='8'/%3E%3C/svg%3E">
-  <link rel="stylesheet" href="css/app.css?v=10">
+  <link rel="stylesheet" href="css/app.css?v=11">
 </head>
 <body>
   <div class="progress" id="loading" aria-hidden="true"></div>
@@ -72,14 +72,12 @@
     <!-- WEAPONS -->
     <section class="view" id="view-weapons" hidden>
       <div class="filters-sticky" id="filters">
-      <div class="toolbar">
+      <div class="filter-grid">
+        <div class="fgroup"><span class="label">Type</span><div class="fctl"><div class="chips" id="section-chips" role="group" aria-label="Weapon type"></div></div></div>
         <label class="search">
           <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
           <input class="input" id="q" type="search" placeholder="Search weapon…" autocomplete="off">
         </label>
-        <div class="fgroup"><span class="label">Type</span><div class="fctl"><div class="chips" id="section-chips" role="group" aria-label="Weapon type"></div></div></div>
-      </div>
-      <div class="toolbar">
         <div class="fgroup"><span class="label">Ammo</span><div class="fctl"><div class="chips" id="ammo-chips" role="group" aria-label="Ammo type"></div></div></div>
         <div class="special-silent">
         <div class="fgroup"><span class="label" data-tip="Special ammo: FMJ, High Velocity, Dumdum... Shows the weapons that have it and their stats with that ammo.">Special</span><div class="fctl"><select class="input" id="special-ammo" aria-label="Special ammo type"></select><button class="icon-btn x" id="clear-special" type="button" aria-label="Clear special ammo" data-tip="Clear special ammo" style="visibility:hidden"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div></div>
@@ -88,17 +86,12 @@
         <div class="fgroup"><span class="label">Slots</span><div class="fctl"><div class="chips" id="slot-chips" role="group" aria-label="Inventory slots"></div></div></div>
       </div>
       <div class="hint-row">
-        <p class="hint">Click a row to see every stat · <b>+</b> adds it to the comparison (max 4) · click headers to sort by several columns in order (click again: flip, third time: remove) · drag a header to move it, drag its edge to resize · hover a stat to learn what it means.</p>
-        <div class="actions-stack">
-          <div class="actions">
-            <button class="btn sm clear-sel" type="button" disabled>Clear comparison <span class="n">0</span></button>
-            <a class="btn sm btn-primary go-compare" href="#/compare" aria-disabled="true">Compare <span class="n">0</span> →</a>
-          </div>
-          <div class="actions">
-            <button class="btn sm" id="reset-sort" type="button" title="Back to sorting by damage only" hidden>Reset sort</button>
-            <button class="btn sm" id="clear-weapon-filters" type="button" title="Reset search and filters (keeps the comparison)">Clear filters</button>
-            <button class="btn sm" id="reset-cols" type="button">Reset columns</button>
-          </div>
+        <div class="actions">
+          <button class="btn sm" id="reset-sort" type="button" title="Back to sorting by damage only" hidden>Reset sort</button>
+          <button class="btn sm" id="clear-weapon-filters" type="button" title="Reset search and filters (keeps the comparison)">Clear filters</button>
+          <button class="btn sm" id="reset-cols" type="button">Reset columns</button>
+          <button class="btn sm clear-sel" type="button" disabled>Clear comparison <span class="n">0</span></button>
+          <a class="btn sm btn-primary go-compare" href="#/compare" aria-disabled="true">Compare <span class="n">0</span> →</a>
         </div>
       </div>
       </div>
@@ -180,6 +173,6 @@
 
   <div class="tooltip" id="tooltip" role="status" hidden></div>
   <div class="tip" id="tip" role="tooltip" hidden></div>
-  <script type="module" src="js/app.js?v=10"></script>
+  <script type="module" src="js/app.js?v=11"></script>
 </body>
 </html>

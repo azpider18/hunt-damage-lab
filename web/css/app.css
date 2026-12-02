@@ -370,8 +370,12 @@ table.grid.mini td.mods { white-space: normal; color: var(--text-mute); font: 11
 .hint-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 10px; }
 .hint-row .hint { margin: 0; }
 .hint-row .actions { display: flex; flex-wrap: wrap; gap: 8px; flex: 0 1 auto; justify-content: flex-end; }
-/* two right-aligned rows of buttons: comparison on top, weapon-list resets below (aligned with Reset columns) */
-.hint-row .actions-stack { display: flex; flex-direction: column; align-items: flex-end; gap: 6px; flex: 0 1 auto; min-width: 0; max-width: 100%; }
+/* the filters: Type, Ammo and Slots on the left; search, Special and Silent on the right, row by row */
+.filter-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 10px 24px; align-items: center; margin-bottom: 12px; }
+.filter-grid > * { min-width: 0; }
+.filter-grid .search, .filter-grid .search .input { width: 100%; }
+.filters-sticky .hint-row { justify-content: flex-end; }
+@media (max-width: 860px) { .filter-grid { grid-template-columns: minmax(0, 1fr); } }
 .btn:disabled { opacity: .35; cursor: default; box-shadow: none; transform: none; border-color: var(--line-2); }
 .btn .n { font-family: var(--mono); color: var(--neon); }
 .tip { position: fixed; z-index: 60; max-width: 280px; padding: 7px 10px; background: var(--surface); color: var(--text);
