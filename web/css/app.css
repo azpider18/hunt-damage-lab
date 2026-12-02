@@ -158,6 +158,7 @@ table.grid th .arrow { display: inline-block; min-width: 12px; text-align: cente
 .dmg-bar.cond { box-shadow: 0 0 8px -1px var(--cond-ohk); }
 .dmg-cell .hv { min-width: 3ch; text-align: left; color: var(--text-mute); font-size: 10.5px; }
 .ammo-tag { font: 600 10px var(--mono); letter-spacing: .04em; color: var(--text-mute); border: 1px solid var(--line-2); padding: 1px 6px; white-space: nowrap; }
+.ammo-tag.special { color: var(--neon); border-color: var(--neon); }
 .dash { color: var(--line-2); }
 
 /* compare: selected weapons */
