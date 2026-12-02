@@ -371,8 +371,11 @@ table.grid.mini td.mods { white-space: normal; color: var(--text-mute); font: 11
 .hint-row .hint { margin: 0; }
 .hint-row .actions { display: flex; flex-wrap: wrap; gap: 8px; flex: 0 1 auto; justify-content: flex-end; }
 /* the filters: Type, Ammo and Slots on the left; search, Special and Silent on the right, row by row */
-.filter-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 10px 24px; align-items: center; margin-bottom: 12px; }
+/* exactly three rows, each on one line: the left column is as wide as its widest filter, the right column takes the rest */
+.filter-grid { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 10px 24px; align-items: center; margin-bottom: 12px; }
 .filter-grid > * { min-width: 0; }
+.filter-grid .chips, .filter-grid .fgroup > .fctl { flex-wrap: nowrap; }
+.filter-grid .special-silent { justify-self: end; }
 .filter-grid .search, .filter-grid .search .input { width: 100%; }
 .filters-sticky .hint-row { justify-content: flex-end; }
 @media (max-width: 860px) { .filter-grid { grid-template-columns: minmax(0, 1fr); } }
